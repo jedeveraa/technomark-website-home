@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investment model | Technomark Life Sciences</title>
+  <meta name="description" content="Technomark invests 30% to 60% of program costs in exchange for equity at biotech-determined valuations, on a fixed budget.">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css">
+  <script>
+    (function (r) {
+      r.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('motion');
+    })(document.documentElement);
+  </script>
+</head>
+<body class="page-model">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav nav--ink" data-nav>
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="index.html" aria-label="Technomark Life Sciences, home">
+        <img class="nav__logo-dark" src="assets/logo/logo.svg" alt="Technomark Life Sciences" width="196" height="22">
+        <img class="nav__logo-light" src="assets/logo/logo-reversed.svg" alt="" width="196" height="22">
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="investment-model.html" aria-current="page">Investment model</a>
+        <a href="track-record.html">Track record</a>
+        <a href="index.html#cases">Case studies</a>
+        <a href="#contact">Contact us</a>
+      </nav>
+      <a class="btn btn--line btn--sm nav__cta" href="#contact">Submit your program</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="sheet" data-menu>
+        <span class="sr-only">Open menu</span><i></i><i></i>
+      </button>
+    </div>
+    <div class="sheet" id="sheet" hidden>
+      <a href="investment-model.html" aria-current="page">Investment model</a>
+      <a href="track-record.html">Track record</a>
+      <a href="index.html#cases">Case studies</a>
+      <a href="#contact">Contact us</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO. Ink Navy with the live cell field, blooming out from the headline on load. -->
+    <section class="im-hero" id="top">
+      <canvas class="im-hero__field" data-field aria-hidden="true"></canvas>
+      <img class="im-hero__fallback" src="assets/img/cell-field.svg" alt="" aria-hidden="true">
+      <div class="im-hero__shade" aria-hidden="true"></div>
+      <div class="wrap grid im-hero__copy">
+        <h1 class="im-hero__title" data-field-origin>The Technomark co-development investment model.</h1>
+        <div class="im-hero__aside">
+          <p class="im-hero__lead">Eliminating development bottlenecks through shared risk and cost transparency.</p>
+          <p>We invest 30% to 60% of program costs in exchange for equity at biotech-determined valuations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ELIGIBLE ASSETS. Two tabs. A stage map shows which part of the path each group covers. -->
+    <section class="band band--lab" id="assets">
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 head__title">Eligible development assets.</h2>
+          <p class="lede head__side">Technomark co-funds programs across therapeutic compounds and medical device clinical validation. Select an asset category to review target criteria.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Asset category">
+            <button class="tabs__tab" type="button" role="tab" id="tab-thera" aria-selected="true" aria-controls="panel-thera">Therapeutics &amp; biologics</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-device" aria-selected="false" aria-controls="panel-device" tabindex="-1">Medical devices</button>
+            <span class="tabs__ink" aria-hidden="true"></span>
+          </div>
+
+          <div class="tabs__panel" role="tabpanel" id="panel-thera" aria-labelledby="tab-thera" tabindex="0">
+            <h3 class="sr-only">Therapeutics &amp; biologics</h3>
+            <ol class="stages" aria-label="Development path: preclinical, IND, Phase I, Phase II, Phase III">
+              <li><i></i><span>Preclinical</span></li>
+              <li><i></i><span>IND</span></li>
+              <li><i></i><span>Phase I</span></li>
+              <li><i></i><span>Phase II</span></li>
+              <li><i></i><span>Phase III</span></li>
+            </ol>
+            <ul class="grid groups">
+              <li class="group" data-span="1-2">
+                <h4>Preclinical &amp; IND-enabling</h4>
+                <ul>
+                  <li>Late-stage preclinical compounds (PK / PD / GLP tox)</li>
+                  <li>OECD GLP toxicology programs</li>
+                  <li>Pre-IND regulatory guidance and submission execution</li>
+                </ul>
+              </li>
+              <li class="group" data-span="1-5">
+                <h4>CMC &amp; formulation</h4>
+                <ul>
+                  <li>Formulation optimization and scale-up manufacturing</li>
+                  <li>Clinical trial material (CTM) supply chain support</li>
+                  <li>Phase-appropriate analytical &amp; stability testing</li>
+                </ul>
+              </li>
+              <li class="group" data-span="3-5">
+                <h4>Clinical development</h4>
+                <ul>
+                  <li>Phase I through Phase III clinical programs</li>
+                  <li>ICH-GCP compliant international clinical trial execution</li>
+                  <li>Footprint across United States, EU, and Australia</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tabs__panel" role="tabpanel" id="panel-device" aria-labelledby="tab-device" tabindex="0" hidden>
+            <h3 class="sr-only">Medical devices</h3>
+            <ol class="stages" aria-label="Development path: bench engineering (not funded), preclinical, first-in-human, pivotal CE / FDA, post-marketing">
+              <li class="is-out"><i></i><span>Bench engineering</span></li>
+              <li><i></i><span>Preclinical</span></li>
+              <li><i></i><span>First-in-human</span></li>
+              <li><i></i><span>Pivotal CE / FDA</span></li>
+              <li><i></i><span>Post-marketing</span></li>
+            </ol>
+            <ul class="grid groups">
+              <li class="group" data-span="2-2">
+                <h4>Preclinical &amp; animal studies</h4>
+                <ul>
+                  <li>Animal model validation and GLP safety evaluations</li>
+                  <li>Biocompatibility &amp; pilot preclinical safety testing</li>
+                  <li>Preparation for regulatory IDE / CE submissions</li>
+                </ul>
+              </li>
+              <li class="group" data-span="3-5">
+                <h4>Human clinical validation</h4>
+                <ul>
+                  <li>First-in-human pilot clinical studies</li>
+                  <li>Pivotal CE Mark &amp; FDA clearance clinical trials</li>
+                  <li>Phase 4 post-marketing clinical device studies</li>
+                </ul>
+              </li>
+              <li class="group group--out" data-span="1-1">
+                <h4>Explicit exclusions</h4>
+                <ul>
+                  <li>We do not fund bench engineering or initial prototype CAD.</li>
+                  <li>Focus is strictly on human clinical and preclinical validation.</li>
+                  <li>Requires clear therapeutic or diagnostic market demand.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="assets__note">Note: we focus strictly on clinical validation (engineering excluded).</p>
+      </div>
+    </section>
+
+    <!-- 3. THE FORMULA. The CRO budget as one bar. Drag the split to set Technomark's share. -->
+    <section class="band band--white" id="formula">
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 head__title">How the co-funding formula works.</h2>
+          <p class="lede head__side">Technomark bridges the gap between conventional CRO market fees and lean trial execution costs, taking the difference as equity.</p>
+        </div>
+
+        <div class="grid calc" data-calc>
+          <div class="calc__budget">
+            <label class="calc__label" for="calc-budget">Estimated market CRO budget</label>
+            <output class="calc__total" for="calc-budget" data-out="budget">$24.0M</output>
+            <input class="range" type="range" id="calc-budget" min="1" max="46" step="0.1" value="24" aria-valuetext="$24.0M">
+            <div class="range__ends" aria-hidden="true"><span>$1M</span><span>$46M</span></div>
+          </div>
+
+          <div class="calc__split">
+            <p class="calc__label" id="share-label">Technomark co-funding share</p>
+            <div class="split" data-split style="--share: 60">
+              <div class="split__reads">
+                <div class="split__read split__read--tm">
+                  <output class="split__fig" data-out="tm">$14.4M</output>
+                  <span class="split__cap"><b>Technomark co-funds</b>Investment delta, in exchange for equity</span>
+                </div>
+                <div class="split__read split__read--co">
+                  <output class="split__fig" data-out="co">$9.6M</output>
+                  <span class="split__cap"><b>Your company funds</b>The remaining balance</span>
+                </div>
+              </div>
+              <div class="split__bar" data-bar>
+                <div class="split__tm"><span class="split__pct" data-out="pct">60<i>%</i></span></div>
+                <div class="split__co"><span class="split__pct" data-out="rest">40<i>%</i></span></div>
+                <div class="split__handle" role="slider" tabindex="0"
+                     aria-labelledby="share-label" aria-valuemin="30" aria-valuemax="60" aria-valuenow="60"
+                     aria-valuetext="60%, Technomark co-funds $14.4M" data-handle></div>
+              </div>
+              <div class="split__range" aria-hidden="true"><span>Co-funding range, 30% to 60%</span></div>
+            </div>
+            <p class="calc__caption">Adjust parameters to dynamically see how Technomark absorbs execution fees ("investment delta") in exchange for equity, protecting your capital round.</p>
+          </div>
+
+          <div class="calc__terms">
+            <h3>Investment commitment</h3>
+            <ul>
+              <li>Technomark funds initial 30% to 60% of execution costs.</li>
+              <li>Company contributes remaining balance (e.g., CTM or baseline funds).</li>
+              <li>Valuation is set entirely by the biotech company.</li>
+              <li>Follow-on commitment available through Phase III.</li>
+            </ul>
+          </div>
+          <p class="sr-only" aria-live="polite" data-live></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GUARANTEES. The headline pins on the left; the guarantee in view takes the Ink rule. -->
+    <section class="band band--lab" id="guarantees">
+      <div class="wrap grid pins" data-pins>
+        <div class="pins__head">
+          <h2 class="h2">Key co-funding guarantees.</h2>
+          <p class="lede">How Technomark aligns interests with biotech management teams and current investors.</p>
+        </div>
+        <ul class="pins__list">
+          <li class="pin-row">
+            <span class="pin-row__bar" aria-hidden="true"></span>
+            <h3>Valuation protection</h3>
+            <p>Valuation is determined entirely by the biotech company. Technomark does not impose predatory down-round pricing.</p>
+          </li>
+          <li class="pin-row">
+            <span class="pin-row__bar" aria-hidden="true"></span>
+            <h3>Fixed budget commitment</h3>
+            <p>Budget is completely fixed. Technomark is responsible for all trial cost overruns without change orders.</p>
+          </li>
+          <li class="pin-row">
+            <span class="pin-row__bar" aria-hidden="true"></span>
+            <h3>Follow-on support</h3>
+            <p>Long-term commitment with follow-on involvement and co-funding options through Phase III clinical trials.</p>
+          </li>
+          <li class="pin-row">
+            <span class="pin-row__bar" aria-hidden="true"></span>
+            <h3>Extension team option</h3>
+            <p>Act as an extension of your drug development team with small/large pharma experience, as hands-on or hands-off as needed.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. EVALUATE + FOOTER. The page's one red action, then the bridge outline. -->
+  <footer class="foot" id="contact">
+    <div class="foot__dots" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="grid foot__cta">
+        <h2 class="foot__title foot__title--long">Evaluate your asset for co-funding.</h2>
+        <div class="foot__ask">
+          <p>Submit your preclinical GLP toxicity or clinical study protocol for a risk-sharing co-development review.</p>
+          <a class="btn btn--red" href="mailto:Ccebass@technomarkls.com?subject=Asset%20brief">Submit asset brief</a>
+          <a class="foot__mail" href="mailto:Ccebass@technomarkls.com">Ccebass@technomarkls.com</a>
+        </div>
+      </div>
+
+      <div class="grid foot__cols">
+        <div class="foot__brand">
+          <img src="assets/logo/logo-reversed.svg" alt="Technomark Life Sciences" width="220" height="25">
+          <p>Specialty life science venture capital. Global access and established presence, 38+ years of excellence.</p>
+        </div>
+        <div>
+          <h3>Investment scope</h3>
+          <ul>
+            <li>Late-stage preclinical and GLP tox</li>
+            <li>CMC and formulation</li>
+            <li>Clinical studies, Phase I to III</li>
+            <li>Medical devices, clinical validation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Global footprint</h3>
+          <ul>
+            <li>United States, clinical and preclinical</li>
+            <li>European Union, regulatory and trials</li>
+            <li>Australia, expansion</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="investment-model.html" aria-current="page">Investment model</a></li>
+            <li><a href="track-record.html">Track record</a></li>
+            <li><a href="index.html#cases">Case studies</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot__art" data-art><svg class="bridge-art" viewBox="0 0 2880 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <path class="b-water" pathLength="1" d="M0 290H2880 M0 299H2880 M0 308H2880 M950 299h60M962 308h36 M1870 299h60M1882 308h36"/>
+  <path class="b-pier" pathLength="1" d="M254 248V290M266 248V290M250 254H270 M434 248V290M446 248V290M430 254H450 M614 248V290M626 248V290M610 254H630 M794 248V290M806 248V290M790 254H810 M2074 248V290M2086 248V290M2070 254H2090 M2254 248V290M2266 248V290M2250 254H2270 M2434 248V290M2446 248V290M2430 254H2450 M2614 248V290M2626 248V290M2610 254H2630 M2794 248V290M2806 248V290M2790 254H2810 M120 290V224H200V290 M2680 290V224H2760V290"/>
+  <path class="b-deck" pathLength="1" d="M0 230H2880 M0 248H2880 M0 230 L16 248 L32 230 L48 248 L64 230 L80 248 L96 230 L112 248 L128 230 L144 248 L160 230 L176 248 L192 230 L208 248 L224 230 L240 248 L256 230 L272 248 L288 230 L304 248 L320 230 L336 248 L352 230 L368 248 L384 230 L400 248 L416 230 L432 248 L448 230 L464 248 L480 230 L496 248 L512 230 L528 248 L544 230 L560 248 L576 230 L592 248 L608 230 L624 248 L640 230 L656 248 L672 230 L688 248 L704 230 L720 248 L736 230 L752 248 L768 230 L784 248 L800 230 L816 248 L832 230 L848 248 L864 230 L880 248 L896 230 L912 248 L928 230 L944 248 L960 230 L976 248 L992 230 L1008 248 L1024 230 L1040 248 L1056 230 L1072 248 L1088 230 L1104 248 L1120 230 L1136 248 L1152 230 L1168 248 L1184 230 L1200 248 L1216 230 L1232 248 L1248 230 L1264 248 L1280 230 L1296 248 L1312 230 L1328 248 L1344 230 L1360 248 L1376 230 L1392 248 L1408 230 L1424 248 L1440 230 L1456 248 L1472 230 L1488 248 L1504 230 L1520 248 L1536 230 L1552 248 L1568 230 L1584 248 L1600 230 L1616 248 L1632 230 L1648 248 L1664 230 L1680 248 L1696 230 L1712 248 L1728 230 L1744 248 L1760 230 L1776 248 L1792 230 L1808 248 L1824 230 L1840 248 L1856 230 L1872 248 L1888 230 L1904 248 L1920 230 L1936 248 L1952 230 L1968 248 L1984 230 L2000 248 L2016 230 L2032 248 L2048 230 L2064 248 L2080 230 L2096 248 L2112 230 L2128 248 L2144 230 L2160 248 L2176 230 L2192 248 L2208 230 L2224 248 L2240 230 L2256 248 L2272 230 L2288 248 L2304 230 L2320 248 L2336 230 L2352 248 L2368 230 L2384 248 L2400 230 L2416 248 L2432 230 L2448 248 L2464 230 L2480 248 L2496 230 L2512 248 L2528 230 L2544 248 L2560 230 L2576 248 L2592 230 L2608 248 L2624 230 L2640 248 L2656 230 L2672 248 L2688 230 L2704 248 L2720 230 L2736 248 L2752 230 L2768 248 L2784 230 L2800 248 L2816 230 L2832 248 L2848 230 L2864 248 L2880 230"/>
+  <path class="b-tower" pathLength="1" d="M958 290L965 40H974L969 290 M1002 290L995 40H986L991 290 M973.6 58H986.4M973.6 68H986.4 M972.4 120H987.6M972.4 130H987.6 M971 190H989M971 200H989 M962 40H998M980 40V26 M1878 290L1885 40H1894L1889 290 M1922 290L1915 40H1906L1911 290 M1893.6 58H1906.4M1893.6 68H1906.4 M1892.4 120H1907.6M1892.4 130H1907.6 M1891 190H1909M1891 200H1909 M1882 40H1918M1900 40V26"/>
+  <path class="b-cable" pathLength="1" d="M980 46 L995.3 57.1 L1010.7 67.9 L1026 78.3 L1041.3 88.3 L1056.7 97.9 L1072 107.2 L1087.3 116.1 L1102.7 124.6 L1118 132.7 L1133.3 140.4 L1148.7 147.8 L1164 154.8 L1179.3 161.4 L1194.7 167.6 L1210 173.5 L1225.3 179 L1240.7 184.1 L1256 188.8 L1271.3 193.1 L1286.7 197.1 L1302 200.7 L1317.3 203.9 L1332.7 206.7 L1348 209.2 L1363.3 211.3 L1378.7 213 L1394 214.3 L1409.3 215.2 L1424.7 215.8 L1440 216 L1455.3 215.8 L1470.7 215.2 L1486 214.3 L1501.3 213 L1516.7 211.3 L1532 209.2 L1547.3 206.7 L1562.7 203.9 L1578 200.7 L1593.3 197.1 L1608.7 193.1 L1624 188.8 L1639.3 184.1 L1654.7 179 L1670 173.5 L1685.3 167.6 L1700.7 161.4 L1716 154.8 L1731.3 147.8 L1746.7 140.4 L1762 132.7 L1777.3 124.6 L1792.7 116.1 L1808 107.2 L1823.3 97.9 L1838.7 88.3 L1854 78.3 L1869.3 67.9 L1884.7 57.1 L1900 46 M160 226 L173.7 226 L187.3 225.9 L201 225.7 L214.7 225.4 L228.3 225.1 L242 224.6 L255.7 224 L269.3 223.3 L283 222.5 L296.7 221.6 L310.3 220.5 L324 219.4 L337.7 218.2 L351.3 216.9 L365 215.5 L378.7 214 L392.3 212.4 L406 210.6 L419.7 208.8 L433.3 206.9 L447 204.9 L460.7 202.7 L474.3 200.5 L488 198.2 L501.7 195.7 L515.3 193.2 L529 190.5 L542.7 187.8 L556.3 184.9 L570 182 L583.7 178.9 L597.3 175.8 L611 172.5 L624.7 169.2 L638.3 165.7 L652 162.2 L665.7 158.5 L679.3 154.7 L693 150.9 L706.7 146.9 L720.3 142.8 L734 138.6 L747.7 134.4 L761.3 130 L775 125.5 L788.7 120.9 L802.3 116.2 L816 111.4 L829.7 106.5 L843.3 101.6 L857 96.5 L870.7 91.3 L884.3 86 L898 80.6 L911.7 75.1 L925.3 69.4 L939 63.7 L952.7 57.9 L966.3 52 L980 46 M1900 46 L1913.7 52 L1927.3 57.9 L1941 63.7 L1954.7 69.4 L1968.3 75.1 L1982 80.6 L1995.7 86 L2009.3 91.3 L2023 96.5 L2036.7 101.6 L2050.3 106.5 L2064 111.4 L2077.7 116.2 L2091.3 120.9 L2105 125.5 L2118.7 130 L2132.3 134.4 L2146 138.6 L2159.7 142.8 L2173.3 146.9 L2187 150.9 L2200.7 154.7 L2214.3 158.5 L2228 162.2 L2241.7 165.7 L2255.3 169.2 L2269 172.5 L2282.7 175.8 L2296.3 178.9 L2310 182 L2323.7 184.9 L2337.3 187.8 L2351 190.5 L2364.7 193.2 L2378.3 195.7 L2392 198.2 L2405.7 200.5 L2419.3 202.7 L2433 204.9 L2446.7 206.9 L2460.3 208.8 L2474 210.6 L2487.7 212.4 L2501.3 214 L2515 215.5 L2528.7 216.9 L2542.3 218.2 L2556 219.4 L2569.7 220.5 L2583.3 221.6 L2597 222.5 L2610.7 223.3 L2624.3 224 L2638 224.6 L2651.7 225.1 L2665.3 225.4 L2679 225.7 L2692.7 225.9 L2706.3 226 L2720 226"/>
+  <path class="b-hanger" pathLength="1" d="M1003 62.5V230 M1026 78.3V230 M1049 93.1V230 M1072 107.2V230 M1095 120.3V230 M1118 132.7V230 M1141 144.1V230 M1164 154.8V230 M1187 164.5V230 M1210 173.5V230 M1233 181.5V230 M1256 188.8V230 M1279 195.1V230 M1302 200.7V230 M1325 205.3V230 M1348 209.2V230 M1371 212.1V230 M1394 214.3V230 M1417 215.5V230 M1440 216V230 M1463 215.5V230 M1486 214.3V230 M1509 212.1V230 M1532 209.2V230 M1555 205.3V230 M1578 200.7V230 M1601 195.1V230 M1624 188.8V230 M1647 181.5V230 M1670 173.5V230 M1693 164.5V230 M1716 154.8V230 M1739 144.1V230 M1762 132.7V230 M1785 120.3V230 M1808 107.2V230 M1831 93.1V230 M1854 78.3V230 M1877 62.5V230 M266 223.4V230 M289 222.1V230 M312 220.4V230 M335 218.5V230 M358 216.2V230 M381 213.7V230 M404 210.9V230 M427 207.8V230 M450 204.4V230 M473 200.7V230 M496 196.7V230 M519 192.5V230 M542 187.9V230 M565 183.1V230 M588 177.9V230 M611 172.5V230 M634 166.8V230 M657 160.8V230 M680 154.5V230 M703 148V230 M726 141.1V230 M749 133.9V230 M772 126.5V230 M795 118.7V230 M818 110.7V230 M841 102.4V230 M864 93.8V230 M887 84.9V230 M910 75.7V230 M933 66.2V230 M956 56.5V230 M1923 56.1V230 M1946 65.8V230 M1969 75.3V230 M1992 84.5V230 M2015 93.4V230 M2038 102V230 M2061 110.4V230 M2084 118.4V230 M2107 126.2V230 M2130 133.6V230 M2153 140.8V230 M2176 147.7V230 M2199 154.3V230 M2222 160.6V230 M2245 166.6V230 M2268 172.3V230 M2291 177.7V230 M2314 182.9V230 M2337 187.7V230 M2360 192.3V230 M2383 196.6V230 M2406 200.6V230 M2429 204.2V230 M2452 207.6V230 M2475 210.8V230 M2498 213.6V230 M2521 216.1V230 M2544 218.4V230 M2567 220.3V230 M2590 222V230 M2613 223.4V230"/>
+  <circle class="b-beacon" cx="980" cy="23" r="4"/><circle class="b-beacon" cx="1900" cy="23" r="4"/>
+</svg></div>
+
+    <div class="wrap foot__base">
+      <p>© 2026 Technomark Life Sciences. All rights reserved.</p>
+      <a href="credits.html">Photographs via Wikimedia Commons</a>
+    </div>
+  </footer>
+
+  <script src="field.js" defer></script>
+  <script src="main.js" defer></script>
+  <script src="model.js" defer></script>
+</body>
+</html>

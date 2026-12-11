@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track record | Technomark Life Sciences</title>
+  <meta name="description" content="38 years of value creation in life sciences: a 68% clinical program success rate, 6 of 7 VC spinouts acquired by large pharma, and 99 CRO M&amp;A deals.">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css"><!-- shared inner-page parts: nav over navy, navy hero, tab rule -->
+  <link rel="stylesheet" href="track.css">
+  <script>
+    (function (r) {
+      r.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('motion');
+    })(document.documentElement);
+  </script>
+</head>
+<body class="page-track">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav nav--ink" data-nav>
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="index.html" aria-label="Technomark Life Sciences, home">
+        <img class="nav__logo-dark" src="assets/logo/logo.svg" alt="Technomark Life Sciences" width="196" height="22">
+        <img class="nav__logo-light" src="assets/logo/logo-reversed.svg" alt="" width="196" height="22">
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="investment-model.html">Investment model</a>
+        <a href="track-record.html" aria-current="page">Track record</a>
+        <a href="#cases">Case studies</a>
+        <a href="#contact">Contact us</a>
+      </nav>
+      <a class="btn btn--line btn--sm nav__cta" href="#contact">Submit your program</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="sheet" data-menu>
+        <span class="sr-only">Open menu</span><i></i><i></i>
+      </button>
+    </div>
+    <div class="sheet" id="sheet" hidden>
+      <a href="investment-model.html">Investment model</a>
+      <a href="track-record.html" aria-current="page">Track record</a>
+      <a href="#cases">Case studies</a>
+      <a href="#contact">Contact us</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO. Ink Navy over the live cell field, blooming out from the headline on load. -->
+    <section class="im-hero tr-hero" id="top">
+      <canvas class="im-hero__field" data-field aria-hidden="true"></canvas>
+      <img class="im-hero__fallback" src="assets/img/cell-field.svg" alt="" aria-hidden="true">
+      <div class="im-hero__shade" aria-hidden="true"></div>
+      <div class="wrap grid im-hero__copy">
+        <h1 class="im-hero__title" data-field-origin>38 years of value creation in life sciences.</h1>
+        <div class="im-hero__aside">
+          <p class="im-hero__lead">A continuous 38-year history of de-risking preclinical and clinical programs, completing 99 CRO M&amp;A deals, and delivering landmark large pharma acquisitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BENCHMARKS. Pick a figure; the logo's dots rearrange to show it. -->
+    <section class="band band--lab" id="benchmarks">
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 head__title" id="bench-title">Performance benchmarks.</h2>
+          <p class="lede head__side">Decades of execution accuracy across therapeutic compounds and medical device clinical validation.</p>
+        </div>
+
+        <div class="grid bench" data-bench>
+          <div class="bench__list" role="radiogroup" aria-labelledby="bench-title">
+            <button class="stat" type="button" role="radio" aria-checked="true" tabindex="0"
+                    data-mode="pct" data-fig="68%" data-cap="Over 38 years of co-funded clinical trials">
+              <span class="stat__bar" aria-hidden="true"></span>
+              <span class="stat__num">68<i>%</i></span>
+              <span class="stat__title">Clinical program success rate</span>
+              <span class="stat__text">68% of all clinical programs invested in over 38 years have successfully met trial endpoints.</span>
+            </button>
+            <button class="stat" type="button" role="radio" aria-checked="false" tabindex="-1"
+                    data-mode="six" data-fig="6 of 7" data-cap="Cambridge spinouts acquired by large pharma">
+              <span class="stat__bar" aria-hidden="true"></span>
+              <span class="stat__num">85<i>%</i><small>6 of 7</small></span>
+              <span class="stat__title">VC fund pharma acquisition rate</span>
+              <span class="stat__text">6 out of 7 UK Cambridge spinout investments acquired by large pharma (Amgen, Takeda, Pfizer).</span>
+            </button>
+            <button class="stat" type="button" role="radio" aria-checked="false" tabindex="-1"
+                    data-mode="deals" data-fig="99 deals" data-cap="CRO M&amp;A transactions over a 12-year period">
+              <span class="stat__bar" aria-hidden="true"></span>
+              <span class="stat__num">99<small>deals</small></span>
+              <span class="stat__title">CRO mergers and acquisitions</span>
+              <span class="stat__text">Completed 99 M&amp;A transactions within the global CRO industry over a 12-year period.</span>
+            </button>
+          </div>
+
+          <figure class="bench__viz">
+            <p class="bench__title">Clinical and exit success track record</p>
+            <svg class="bench__svg" viewBox="0 0 100 100" data-matrix aria-hidden="true" focusable="false"></svg>
+            <figcaption class="bench__tag"><b>68%</b><span>Over 38 years of co-funded clinical trials</span></figcaption>
+            <p class="sr-only" aria-live="polite" data-live></p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CASE STUDIES. Filter by area; full details open in a tabbed modal. -->
+    <section class="band band--white" id="cases">
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 head__title">Representative case studies.</h2>
+          <p class="lede head__side">Explore how Technomark co-funded, de-risked, and executed programs across therapeutics and medical devices.</p>
+        </div>
+
+        <div class="filter" data-filter>
+          <div class="tabs__list" role="group" aria-label="Filter case studies">
+            <button class="tabs__tab" type="button" aria-pressed="true" data-cat="all">All case studies<span class="filter__n">4</span></button>
+            <button class="tabs__tab" type="button" aria-pressed="false" data-cat="therapeutics">Therapeutics &amp; biologics<span class="filter__n">2</span></button>
+            <button class="tabs__tab" type="button" aria-pressed="false" data-cat="devices">Medical devices<span class="filter__n">2</span></button>
+            <button class="tabs__tab" type="button" aria-pressed="false" data-cat="preclinical">Preclinical / GLP<span class="filter__n">1</span></button>
+            <span class="tabs__ink" aria-hidden="true"></span>
+          </div>
+          <p class="sr-only" aria-live="polite" data-filter-live></p>
+        </div>
+
+        <div class="grid cs-grid">
+          <article class="cs" data-cat="therapeutics" id="case-oncology">
+            <figure class="photo"><img src="assets/img/photo-f7803631-960.jpg" alt="A histologic slide under a microscope" width="960" height="1445" loading="lazy"></figure>
+            <p class="cs__meta">Therapeutics, oncology</p>
+            <h3 class="cs__title">US East Coast oncology biotech</h3>
+            <dl class="cs__facts">
+              <div><dt>Trial scope</dt><dd>100-patient Phase IIb/III NSCLC</dd></div>
+              <div><dt>Biotech raised</dt><dd>$1.3M USD</dd></div>
+              <div><dt>Co-funded budget</dt><dd>$40M+ USD</dd></div>
+            </dl>
+            <p class="cs__text">Biotech contributed clinical trial material and $1.3M; Technomark co-funded and executed the remaining $40M+ trial under FDA IND.</p>
+            <div class="phase" data-at="4" role="img" aria-label="Stage: Phase IIb to III"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">Phase IIb to III</p>
+            <div class="cs__detail" data-badge="Therapeutics, oncology" data-sub="100-patient NSCLC Phase IIb/III program under FDA IND">
+              <section data-pane="metrics">
+                <h4 class="sr-only">Trial metrics</h4>
+                <dl class="cm__metrics">
+                  <div><dt>Trial phase</dt><dd>Phase IIb/III</dd></div>
+                  <div><dt>Patient population</dt><dd>100 patients</dd></div>
+                  <div><dt>Indication</dt><dd>NSCLC biologic</dd></div>
+                  <div><dt>Regulatory framework</dt><dd>FDA IND (ICH-GCP)</dd></div>
+                </dl>
+                <h4>Clinical scope &amp; design</h4>
+                <p>The biotechnology company was advancing a proprietary biologic compound targeting non-small cell lung cancer (NSCLC) under an FDA IND. The program required a rigorous, multi-center 100-patient ICH-GCP trial to complete Phase IIb/III development.</p>
+              </section>
+              <section data-pane="structure">
+                <h4>Capital risk-sharing</h4>
+                <div class="cm__split" data-tm="40" data-co="1.3">
+                  <div class="cm__reads">
+                    <p><b>$40M+</b><span>Technomark co-funding</span></p>
+                    <p><b>$1.3M</b><span>Biotech raised</span></p>
+                  </div>
+                  <div class="cm__bar" aria-hidden="true"><i></i></div>
+                  <p class="cm__total">Total program budget: $41.3M+</p>
+                </div>
+                <h4>Investment mechanics</h4>
+                <p>The biotech had raised $1.3M in capital, insufficient to cover the multi-million dollar clinical execution costs. Technomark co-funded the remainder of the $40M+ trial budget under a fixed-budget commitment, accepting the &ldquo;investment delta&rdquo; as equity at a biotech-determined valuation.</p>
+              </section>
+              <section data-pane="outcomes">
+                <h4>Key regulatory &amp; clinical outcomes</h4>
+                <ul class="cm__outcomes">
+                  <li>Fully executed 100-patient Phase IIb/III NSCLC clinical study under full ICH-GCP compliance.</li>
+                  <li>Completed execution under a fixed budget guarantee with zero change orders to the biotech company.</li>
+                  <li>Significantly preserved founder runway while advancing asset to high-value inflection point.</li>
+                </ul>
+              </section>
+            </div>
+            <button class="btn btn--line btn--sm cs__open" type="button" aria-haspopup="dialog">View full details<span class="sr-only">: US East Coast oncology biotech</span></button>
+          </article>
+
+          <article class="cs" data-cat="devices" id="case-glysure">
+            <figure class="photo"><img src="assets/img/photo-f142474010-960.jpg" alt="A glucose sensor needle" width="960" height="640" loading="lazy"></figure>
+            <p class="cs__meta">Medical device, ICU diagnostics</p>
+            <h3 class="cs__title">Glysure Ltd (Oxford, UK)</h3>
+            <dl class="cs__facts">
+              <div><dt>Indication</dt><dd>Tight glycemic control (ICU)</dd></div>
+              <div><dt>Patients dosed</dt><dd>500+ patients</dd></div>
+              <div><dt>Regulatory milestone</dt><dd>2 CE marks &amp; ISO 13485</dd></div>
+            </dl>
+            <p class="cs__text">Technomark co-funded pilot and pivotal trials, dosing 500+ patients and achieving ISO 13485 certification and 2 CE marks.</p>
+            <div class="phase" data-at="5" role="img" aria-label="Stage: reached patients, with CE marks"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">CE marked, in patients</p>
+            <div class="cs__detail" data-badge="Medical devices, ICU" data-sub="Continuous intravascular glucose monitoring system">
+              <section data-pane="metrics">
+                <h4 class="sr-only">Trial metrics</h4>
+                <dl class="cm__metrics">
+                  <div><dt>Patients dosed</dt><dd>500+ patients</dd></div>
+                  <div><dt>Certifications</dt><dd>ISO 13485</dd></div>
+                  <div><dt>Clearances</dt><dd>2 CE marks</dd></div>
+                  <div><dt>Target market</dt><dd>$5B+ ICU demand</dd></div>
+                </dl>
+                <h4>Clinical scope &amp; design</h4>
+                <p>Glysure developed a continuous intravascular glucose monitoring system to meet the global $5B+ market demand for tight glycemic control (TGC) in hospital intensive care units (ICUs). The program progressed from initial pilot evaluations to full-scale clinical trials.</p>
+              </section>
+              <section data-pane="structure">
+                <h4>Capital risk-sharing</h4>
+                <div class="cm__split" data-tm="7.0" data-co="3.0">
+                  <div class="cm__reads">
+                    <p><b>$7.0M</b><span>Technomark co-funding</span></p>
+                    <p><b>$3.0M</b><span>Glysure pilot capital</span></p>
+                  </div>
+                  <div class="cm__bar" aria-hidden="true"><i></i></div>
+                  <p class="cm__total">Total clinical capital: $10.0M</p>
+                </div>
+                <h4>Investment mechanics</h4>
+                <p>Technomark co-funded and managed the primary clinical trials required for European regulatory approvals. Capital was deployed across clinical trial sites to handle patient enrollment and trial oversight on a risk-sharing basis.</p>
+              </section>
+              <section data-pane="outcomes">
+                <h4>Key regulatory &amp; clinical outcomes</h4>
+                <ul class="cm__outcomes">
+                  <li>Successfully enrolled and dosed over 500 ICU patients across clinical pilot and pivotal studies.</li>
+                  <li>Achieved ISO 13485 medical device quality management system certification.</li>
+                  <li>Completed enrollment in two regulatory trials resulting in 2 CE mark approvals.</li>
+                </ul>
+              </section>
+            </div>
+            <button class="btn btn--line btn--sm cs__open" type="button" aria-haspopup="dialog">View full details<span class="sr-only">: Glysure Ltd</span></button>
+          </article>
+
+          <article class="cs" data-cat="preclinical therapeutics" id="case-inflammatory">
+            <figure class="photo"><img src="assets/img/photo-f162111115-960.jpg" alt="An antibiotic sensitivity testing plate reader" width="960" height="540" loading="lazy"></figure>
+            <p class="cs__meta">Preclinical, immunology</p>
+            <h3 class="cs__title">UK inflammatory biotech</h3>
+            <dl class="cs__facts">
+              <div><dt>Scope</dt><dd>IND-enabling GLP tox</dd></div>
+              <div><dt>Biotech contribution</dt><dd>$550K USD</dd></div>
+              <div><dt>Outcome</dt><dd>FDA IND application completed</dd></div>
+            </dl>
+            <p class="cs__text">Biotech contributed $550K; Technomark co-funded the balance to complete OECD GLP toxicology &amp; pre-IND studies for equity.</p>
+            <div class="phase" data-at="1" role="img" aria-label="Stage: preclinical, IND application completed"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">Preclinical, IND filed</p>
+            <div class="cs__detail" data-badge="Preclinical, GLP tox" data-sub="IND-enabling preclinical and 28-day GLP toxicology program">
+              <section data-pane="metrics">
+                <h4 class="sr-only">Trial metrics</h4>
+                <dl class="cm__metrics">
+                  <div><dt>Study type</dt><dd>28-day GLP tox</dd></div>
+                  <div><dt>Standard</dt><dd>OECD GLP guidelines</dd></div>
+                  <div><dt>Biotech contribution</dt><dd>$550K USD</dd></div>
+                  <div><dt>Objective</dt><dd>FDA IND application</dd></div>
+                </dl>
+                <h4>Clinical scope &amp; design</h4>
+                <p>A UK-based immunology biotech required a complete preclinical data package to file an FDA IND application. The program centered on a 28-day GLP toxicology and PK/PD safety evaluation conducted under OECD GLP standards.</p>
+              </section>
+              <section data-pane="structure">
+                <h4>Capital risk-sharing</h4>
+                <div class="cm__split" data-tm="1.45" data-co="0.55">
+                  <div class="cm__reads">
+                    <p><b>$1.45M</b><span>Technomark co-funding</span></p>
+                    <p><b>$550K</b><span>Biotech share</span></p>
+                  </div>
+                  <div class="cm__bar" aria-hidden="true"><i></i></div>
+                  <p class="cm__total">Total preclinical budget: $2.0M</p>
+                </div>
+                <h4>Investment mechanics</h4>
+                <p>The biotech contributed $550K USD towards the GLP tox budget. Technomark co-funded and executed the remaining budget balance in exchange for equity, absorbing all cost risk associated with preclinical execution.</p>
+              </section>
+              <section data-pane="outcomes">
+                <h4>Key regulatory &amp; clinical outcomes</h4>
+                <ul class="cm__outcomes">
+                  <li>Executed OECD GLP-compliant 28-day toxicology package on schedule.</li>
+                  <li>Generated complete pre-IND safety data required for successful FDA filing.</li>
+                  <li>Allowed biotech management to conserve cash while finalizing clinical protocol designs.</li>
+                </ul>
+              </section>
+            </div>
+            <button class="btn btn--line btn--sm cs__open" type="button" aria-haspopup="dialog">View full details<span class="sr-only">: UK inflammatory biotech</span></button>
+          </article>
+
+          <article class="cs" data-cat="devices" id="case-medifocus">
+            <figure class="photo"><img src="assets/img/photo-f179834465-960.jpg" alt="Disposable pipette tips in laboratory tip boxes" width="960" height="640" loading="lazy"></figure>
+            <p class="cs__meta">Medical device, urology</p>
+            <h3 class="cs__title">Medifocus Inc. (Maryland, USA)</h3>
+            <dl class="cs__facts">
+              <div><dt>Study type</dt><dd>Phase 4 post-marketing</dd></div>
+              <div><dt>Duration</dt><dd>5-year study</dd></div>
+              <div><dt>Focus area</dt><dd>BPH medical device</dd></div>
+            </dl>
+            <p class="cs__text">Conducted a 5-year Phase 4 post-marketing safety and efficacy trial for a BPH medical device under Technomark co-funding.</p>
+            <div class="phase" data-at="5" role="img" aria-label="Stage: post-marketing, Phase 4"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">Post-marketing, Phase 4</p>
+            <div class="cs__detail" data-badge="Medical devices, post-market" data-sub="5-year Phase 4 post-marketing study for BPH device">
+              <section data-pane="metrics">
+                <h4 class="sr-only">Trial metrics</h4>
+                <dl class="cm__metrics">
+                  <div><dt>Trial type</dt><dd>Phase 4 post-market</dd></div>
+                  <div><dt>Study duration</dt><dd>5 years</dd></div>
+                  <div><dt>Indication</dt><dd>BPH device</dd></div>
+                  <div><dt>Regulatory body</dt><dd>FDA compliance</dd></div>
+                </dl>
+                <h4>Clinical scope &amp; design</h4>
+                <p>Medifocus required long-term, 5-year post-marketing clinical evidence for its FDA-approved benign prostatic hyperplasia (BPH) medical device to satisfy regulatory safety monitoring standards.</p>
+              </section>
+              <section data-pane="structure">
+                <h4>Capital risk-sharing</h4>
+                <div class="cm__split" data-tm="2.8" data-co="1.2">
+                  <div class="cm__reads">
+                    <p><b>$2.8M</b><span>Technomark co-funding</span></p>
+                    <p><b>$1.2M</b><span>Medifocus share</span></p>
+                  </div>
+                  <div class="cm__bar" aria-hidden="true"><i></i></div>
+                  <p class="cm__total">Total study budget: $4.0M</p>
+                </div>
+                <h4>Investment mechanics</h4>
+                <p>Technomark provided co-funding and long-term project management to execute the 5-year study protocol under a fixed budget agreement, shielding the company from ongoing monitoring cost overruns.</p>
+              </section>
+              <section data-pane="outcomes">
+                <h4>Key regulatory &amp; clinical outcomes</h4>
+                <ul class="cm__outcomes">
+                  <li>Maintained continuous 5-year post-marketing safety data gathering.</li>
+                  <li>Preserved commercial regulatory compliance for the BPH device in North America.</li>
+                  <li>Demonstrated long-term efficacy without adding unbudgeted CRO costs.</li>
+                </ul>
+              </section>
+            </div>
+            <button class="btn btn--line btn--sm cs__open" type="button" aria-haspopup="dialog">View full details<span class="sr-only">: Medifocus Inc.</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIME CAPSULE. The year stays pinned and rolls as you read; the ruler shows where each milestone sits in 38 years. -->
+    <section class="band band--lab" id="history">
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 head__title">Technomark time capsule.</h2>
+          <p class="lede head__side">Scroll or click through key milestones across our 38-year history.</p>
+        </div>
+
+        <div class="grid tl" data-tl>
+          <div class="tl__aside" aria-hidden="true">
+            <p class="odo" data-odo>1987</p>
+            <p class="tl__to" data-to></p>
+            <p class="tl__label" data-label>London foundation</p>
+            <div class="ruler" data-ruler></div>
+          </div>
+
+          <ol class="tl__list">
+            <li class="ms" data-from="1987" data-end="1987" data-label="London foundation">
+              <span class="ms__bar" aria-hidden="true"></span>
+              <p class="ms__meta"><span>1987</span><span>London foundation</span></p>
+              <h3><button class="ms__btn" type="button">Pioneered global pharma outsourcing</button></h3>
+              <p class="ms__text">First to provide global drug development outsourcing to pharmaceutical leaders Wellcome, Beecham, Hoechst.</p>
+            </li>
+            <li class="ms" data-from="1987" data-end="1999" data-to="to 1999" data-label="CRO M&amp;A leadership">
+              <span class="ms__bar" aria-hidden="true"></span>
+              <p class="ms__meta"><span>1987 to 1999</span><span>CRO M&amp;A leadership</span></p>
+              <h3><button class="ms__btn" type="button">99 CRO M&amp;A transactions completed</button></h3>
+              <p class="ms__text">Completed 99 mergers &amp; acquisitions within the CRO industry over a 12-year expansion period.</p>
+            </li>
+            <li class="ms" data-from="1991" data-end="1997" data-to="to 1997" data-label="First VC fund exits">
+              <span class="ms__bar" aria-hidden="true"></span>
+              <p class="ms__meta"><span>1991 to 1997</span><span>First VC fund exits</span></p>
+              <h3><button class="ms__btn" type="button">6 of 7 spinouts acquired by large pharma</button></h3>
+              <p class="ms__text">Invested in 7 Cambridge University spinouts; 6 acquired (e.g., Biovex acquired by Amgen for $1B USD, Paradigm acquired by Takeda).</p>
+            </li>
+            <li class="ms" data-from="2005" data-end="2005" data-label="Landmark corporate advisory">
+              <span class="ms__bar" aria-hidden="true"></span>
+              <p class="ms__meta"><span>2005</span><span>Landmark corporate advisory</span></p>
+              <h3><button class="ms__btn" type="button">Formation of Astellas Pharmaceuticals</button></h3>
+              <p class="ms__text">Technomark Corporate Finance Division established the merger of Yamanouchi Pharmaceutical and Fujisawa Pharmaceutical.</p>
+            </li>
+            <li class="ms ms--now" data-from="2008" data-end="2026" data-to="to today" data-label="Evergreen co-funding">
+              <span class="ms__bar" aria-hidden="true"></span>
+              <p class="ms__meta"><span>2008 to present</span><span>Evergreen co-funding</span></p>
+              <h3><button class="ms__btn" type="button">Thiakis acquisition &amp; continuous co-development</button></h3>
+              <p class="ms__text">Co-developed Thiakis Ltd (acquired by Wyeth/Pfizer in 2008) and continues operating as an evergreen risk-sharing co-development VC.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CASE DETAIL. A centered modal with three tabs, filled from the case it opens. -->
+  <dialog class="cm" aria-labelledby="cm-title" data-modal>
+    <div class="cm__scrim" data-close></div>
+    <div class="cm__box">
+      <div class="cm__head">
+        <div>
+          <p class="cm__badge" data-m="badge"></p>
+          <h2 class="cm__title" id="cm-title" data-m="title"></h2>
+          <p class="cm__sub" data-m="sub"></p>
+        </div>
+        <button class="cm__close" type="button" data-close><span class="sr-only">Close</span></button>
+      </div>
+      <div class="cm__tabs">
+        <div class="tabs__list" role="tablist" aria-label="Case details">
+          <button class="tabs__tab" type="button" role="tab" id="cm-tab-metrics" aria-controls="cm-pane-metrics" aria-selected="true">Trial metrics</button>
+          <button class="tabs__tab" type="button" role="tab" id="cm-tab-structure" aria-controls="cm-pane-structure" aria-selected="false" tabindex="-1">Co-funding structure</button>
+          <button class="tabs__tab" type="button" role="tab" id="cm-tab-outcomes" aria-controls="cm-pane-outcomes" aria-selected="false" tabindex="-1">Outcomes &amp; milestones</button>
+          <span class="tabs__ink" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="cm__body">
+        <div class="cm__pane" role="tabpanel" id="cm-pane-metrics" aria-labelledby="cm-tab-metrics" tabindex="0"></div>
+        <div class="cm__pane" role="tabpanel" id="cm-pane-structure" aria-labelledby="cm-tab-structure" tabindex="0" hidden></div>
+        <div class="cm__pane" role="tabpanel" id="cm-pane-outcomes" aria-labelledby="cm-tab-outcomes" tabindex="0" hidden></div>
+      </div>
+      <div class="cm__foot">
+        <p class="cm__note">Data extracted directly from Technomark co-development case archives.</p>
+        <a class="btn btn--red cm__cta" href="mailto:Ccebass@technomarkls.com?subject=Program%20submission" data-m="cta">Submit a similar program</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 5. CONTACT + FOOTER. The page's one red action, then the bridge outline. -->
+  <footer class="foot" id="contact">
+    <div class="foot__dots" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="grid foot__cta">
+        <h2 class="foot__title">Submit your program.</h2>
+        <div class="foot__ask">
+          <p>Please send all inquiries for our London and Philadelphia offices to our global coordinator, Ms. Cate Cebass.</p>
+          <a class="btn btn--red" href="mailto:Ccebass@technomarkls.com?subject=Program%20submission">Submit your program</a>
+          <a class="foot__mail" href="mailto:Ccebass@technomarkls.com">Ccebass@technomarkls.com</a>
+        </div>
+      </div>
+
+      <div class="grid foot__cols">
+        <div class="foot__brand">
+          <img src="assets/logo/logo-reversed.svg" alt="Technomark Life Sciences" width="220" height="25">
+          <p>Specialty life science venture capital. Global access and established presence, 38+ years of excellence.</p>
+        </div>
+        <div>
+          <h3>Investment scope</h3>
+          <ul>
+            <li>Late-stage preclinical and GLP tox</li>
+            <li>CMC and formulation</li>
+            <li>Clinical studies, Phase I to III</li>
+            <li>Medical devices, clinical validation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Global footprint</h3>
+          <ul>
+            <li>United States, clinical and preclinical</li>
+            <li>European Union, regulatory and trials</li>
+            <li>Australia, expansion</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="investment-model.html">Investment model</a></li>
+            <li><a href="track-record.html" aria-current="page">Track record</a></li>
+            <li><a href="#cases">Case studies</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot__art" data-art><svg class="bridge-art" viewBox="0 0 2880 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <path class="b-water" pathLength="1" d="M0 290H2880 M0 299H2880 M0 308H2880 M950 299h60M962 308h36 M1870 299h60M1882 308h36"/>
+  <path class="b-pier" pathLength="1" d="M254 248V290M266 248V290M250 254H270 M434 248V290M446 248V290M430 254H450 M614 248V290M626 248V290M610 254H630 M794 248V290M806 248V290M790 254H810 M2074 248V290M2086 248V290M2070 254H2090 M2254 248V290M2266 248V290M2250 254H2270 M2434 248V290M2446 248V290M2430 254H2450 M2614 248V290M2626 248V290M2610 254H2630 M2794 248V290M2806 248V290M2790 254H2810 M120 290V224H200V290 M2680 290V224H2760V290"/>
+  <path class="b-deck" pathLength="1" d="M0 230H2880 M0 248H2880 M0 230 L16 248 L32 230 L48 248 L64 230 L80 248 L96 230 L112 248 L128 230 L144 248 L160 230 L176 248 L192 230 L208 248 L224 230 L240 248 L256 230 L272 248 L288 230 L304 248 L320 230 L336 248 L352 230 L368 248 L384 230 L400 248 L416 230 L432 248 L448 230 L464 248 L480 230 L496 248 L512 230 L528 248 L544 230 L560 248 L576 230 L592 248 L608 230 L624 248 L640 230 L656 248 L672 230 L688 248 L704 230 L720 248 L736 230 L752 248 L768 230 L784 248 L800 230 L816 248 L832 230 L848 248 L864 230 L880 248 L896 230 L912 248 L928 230 L944 248 L960 230 L976 248 L992 230 L1008 248 L1024 230 L1040 248 L1056 230 L1072 248 L1088 230 L1104 248 L1120 230 L1136 248 L1152 230 L1168 248 L1184 230 L1200 248 L1216 230 L1232 248 L1248 230 L1264 248 L1280 230 L1296 248 L1312 230 L1328 248 L1344 230 L1360 248 L1376 230 L1392 248 L1408 230 L1424 248 L1440 230 L1456 248 L1472 230 L1488 248 L1504 230 L1520 248 L1536 230 L1552 248 L1568 230 L1584 248 L1600 230 L1616 248 L1632 230 L1648 248 L1664 230 L1680 248 L1696 230 L1712 248 L1728 230 L1744 248 L1760 230 L1776 248 L1792 230 L1808 248 L1824 230 L1840 248 L1856 230 L1872 248 L1888 230 L1904 248 L1920 230 L1936 248 L1952 230 L1968 248 L1984 230 L2000 248 L2016 230 L2032 248 L2048 230 L2064 248 L2080 230 L2096 248 L2112 230 L2128 248 L2144 230 L2160 248 L2176 230 L2192 248 L2208 230 L2224 248 L2240 230 L2256 248 L2272 230 L2288 248 L2304 230 L2320 248 L2336 230 L2352 248 L2368 230 L2384 248 L2400 230 L2416 248 L2432 230 L2448 248 L2464 230 L2480 248 L2496 230 L2512 248 L2528 230 L2544 248 L2560 230 L2576 248 L2592 230 L2608 248 L2624 230 L2640 248 L2656 230 L2672 248 L2688 230 L2704 248 L2720 230 L2736 248 L2752 230 L2768 248 L2784 230 L2800 248 L2816 230 L2832 248 L2848 230 L2864 248 L2880 230"/>
+  <path class="b-tower" pathLength="1" d="M958 290L965 40H974L969 290 M1002 290L995 40H986L991 290 M973.6 58H986.4M973.6 68H986.4 M972.4 120H987.6M972.4 130H987.6 M971 190H989M971 200H989 M962 40H998M980 40V26 M1878 290L1885 40H1894L1889 290 M1922 290L1915 40H1906L1911 290 M1893.6 58H1906.4M1893.6 68H1906.4 M1892.4 120H1907.6M1892.4 130H1907.6 M1891 190H1909M1891 200H1909 M1882 40H1918M1900 40V26"/>
+  <path class="b-cable" pathLength="1" d="M980 46 L995.3 57.1 L1010.7 67.9 L1026 78.3 L1041.3 88.3 L1056.7 97.9 L1072 107.2 L1087.3 116.1 L1102.7 124.6 L1118 132.7 L1133.3 140.4 L1148.7 147.8 L1164 154.8 L1179.3 161.4 L1194.7 167.6 L1210 173.5 L1225.3 179 L1240.7 184.1 L1256 188.8 L1271.3 193.1 L1286.7 197.1 L1302 200.7 L1317.3 203.9 L1332.7 206.7 L1348 209.2 L1363.3 211.3 L1378.7 213 L1394 214.3 L1409.3 215.2 L1424.7 215.8 L1440 216 L1455.3 215.8 L1470.7 215.2 L1486 214.3 L1501.3 213 L1516.7 211.3 L1532 209.2 L1547.3 206.7 L1562.7 203.9 L1578 200.7 L1593.3 197.1 L1608.7 193.1 L1624 188.8 L1639.3 184.1 L1654.7 179 L1670 173.5 L1685.3 167.6 L1700.7 161.4 L1716 154.8 L1731.3 147.8 L1746.7 140.4 L1762 132.7 L1777.3 124.6 L1792.7 116.1 L1808 107.2 L1823.3 97.9 L1838.7 88.3 L1854 78.3 L1869.3 67.9 L1884.7 57.1 L1900 46 M160 226 L173.7 226 L187.3 225.9 L201 225.7 L214.7 225.4 L228.3 225.1 L242 224.6 L255.7 224 L269.3 223.3 L283 222.5 L296.7 221.6 L310.3 220.5 L324 219.4 L337.7 218.2 L351.3 216.9 L365 215.5 L378.7 214 L392.3 212.4 L406 210.6 L419.7 208.8 L433.3 206.9 L447 204.9 L460.7 202.7 L474.3 200.5 L488 198.2 L501.7 195.7 L515.3 193.2 L529 190.5 L542.7 187.8 L556.3 184.9 L570 182 L583.7 178.9 L597.3 175.8 L611 172.5 L624.7 169.2 L638.3 165.7 L652 162.2 L665.7 158.5 L679.3 154.7 L693 150.9 L706.7 146.9 L720.3 142.8 L734 138.6 L747.7 134.4 L761.3 130 L775 125.5 L788.7 120.9 L802.3 116.2 L816 111.4 L829.7 106.5 L843.3 101.6 L857 96.5 L870.7 91.3 L884.3 86 L898 80.6 L911.7 75.1 L925.3 69.4 L939 63.7 L952.7 57.9 L966.3 52 L980 46 M1900 46 L1913.7 52 L1927.3 57.9 L1941 63.7 L1954.7 69.4 L1968.3 75.1 L1982 80.6 L1995.7 86 L2009.3 91.3 L2023 96.5 L2036.7 101.6 L2050.3 106.5 L2064 111.4 L2077.7 116.2 L2091.3 120.9 L2105 125.5 L2118.7 130 L2132.3 134.4 L2146 138.6 L2159.7 142.8 L2173.3 146.9 L2187 150.9 L2200.7 154.7 L2214.3 158.5 L2228 162.2 L2241.7 165.7 L2255.3 169.2 L2269 172.5 L2282.7 175.8 L2296.3 178.9 L2310 182 L2323.7 184.9 L2337.3 187.8 L2351 190.5 L2364.7 193.2 L2378.3 195.7 L2392 198.2 L2405.7 200.5 L2419.3 202.7 L2433 204.9 L2446.7 206.9 L2460.3 208.8 L2474 210.6 L2487.7 212.4 L2501.3 214 L2515 215.5 L2528.7 216.9 L2542.3 218.2 L2556 219.4 L2569.7 220.5 L2583.3 221.6 L2597 222.5 L2610.7 223.3 L2624.3 224 L2638 224.6 L2651.7 225.1 L2665.3 225.4 L2679 225.7 L2692.7 225.9 L2706.3 226 L2720 226"/>
+  <path class="b-hanger" pathLength="1" d="M1003 62.5V230 M1026 78.3V230 M1049 93.1V230 M1072 107.2V230 M1095 120.3V230 M1118 132.7V230 M1141 144.1V230 M1164 154.8V230 M1187 164.5V230 M1210 173.5V230 M1233 181.5V230 M1256 188.8V230 M1279 195.1V230 M1302 200.7V230 M1325 205.3V230 M1348 209.2V230 M1371 212.1V230 M1394 214.3V230 M1417 215.5V230 M1440 216V230 M1463 215.5V230 M1486 214.3V230 M1509 212.1V230 M1532 209.2V230 M1555 205.3V230 M1578 200.7V230 M1601 195.1V230 M1624 188.8V230 M1647 181.5V230 M1670 173.5V230 M1693 164.5V230 M1716 154.8V230 M1739 144.1V230 M1762 132.7V230 M1785 120.3V230 M1808 107.2V230 M1831 93.1V230 M1854 78.3V230 M1877 62.5V230 M266 223.4V230 M289 222.1V230 M312 220.4V230 M335 218.5V230 M358 216.2V230 M381 213.7V230 M404 210.9V230 M427 207.8V230 M450 204.4V230 M473 200.7V230 M496 196.7V230 M519 192.5V230 M542 187.9V230 M565 183.1V230 M588 177.9V230 M611 172.5V230 M634 166.8V230 M657 160.8V230 M680 154.5V230 M703 148V230 M726 141.1V230 M749 133.9V230 M772 126.5V230 M795 118.7V230 M818 110.7V230 M841 102.4V230 M864 93.8V230 M887 84.9V230 M910 75.7V230 M933 66.2V230 M956 56.5V230 M1923 56.1V230 M1946 65.8V230 M1969 75.3V230 M1992 84.5V230 M2015 93.4V230 M2038 102V230 M2061 110.4V230 M2084 118.4V230 M2107 126.2V230 M2130 133.6V230 M2153 140.8V230 M2176 147.7V230 M2199 154.3V230 M2222 160.6V230 M2245 166.6V230 M2268 172.3V230 M2291 177.7V230 M2314 182.9V230 M2337 187.7V230 M2360 192.3V230 M2383 196.6V230 M2406 200.6V230 M2429 204.2V230 M2452 207.6V230 M2475 210.8V230 M2498 213.6V230 M2521 216.1V230 M2544 218.4V230 M2567 220.3V230 M2590 222V230 M2613 223.4V230"/>
+  <circle class="b-beacon" cx="980" cy="23" r="4"/><circle class="b-beacon" cx="1900" cy="23" r="4"/>
+</svg></div>
+
+    <div class="wrap foot__base">
+      <p>© 2026 Technomark Life Sciences. All rights reserved.</p>
+      <a href="credits.html">Photographs via Wikimedia Commons</a>
+    </div>
+  </footer>
+
+  <script src="field.js" defer></script>
+  <script src="main.js" defer></script>
+  <script src="track.js" defer></script>
+</body>
+</html>

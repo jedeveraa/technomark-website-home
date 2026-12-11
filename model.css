@@ -1,0 +1,239 @@
+/* Technomark v5, Investment model page. Loads after style.css and only adds what this page needs:
+   the navy hero over the live cell field, the asset tabs with their stage map, the co-funding
+   split bar, and the pinned guarantees. Same tokens, square corners, Satoshi 500 and 700. */
+
+/* ---------- nav over a navy hero: white until the page moves, then the usual Lab White nav ---------- */
+.nav__logo-light { display: none; }
+.nav--ink:not(.is-solid) .nav__logo-dark { display: none; }
+.nav--ink:not(.is-solid) .nav__logo-light { display: block; }
+.nav--ink:not(.is-solid) .nav__links a { color: #fff; }
+.nav--ink:not(.is-solid) .nav__menu { box-shadow: inset 0 0 0 1.5px #fff; }
+.nav--ink:not(.is-solid) .nav__menu i { background: #fff; }
+.nav--ink:not(.is-solid) :focus-visible { outline-color: var(--cell); }
+.nav__links a[aria-current="page"] { background-size: 100% 1.5px; }
+.sheet a[aria-current="page"] { color: var(--deep); }
+
+/* ---------- 1. hero ---------- */
+.im-hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; align-items: flex-end;
+  min-height: clamp(560px, 76svh, 760px);
+  background: var(--ink); color: #fff;
+}
+.im-hero__field, .im-hero__fallback { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
+.im-hero__field { opacity: .6; }
+.im-hero__fallback { object-fit: cover; opacity: .18; }
+.im-hero:not(.has-field) .im-hero__field, .im-hero.has-field .im-hero__fallback { display: none; }
+/* the wash keeps the cells behind the type quiet and lets them show in the open top right */
+.im-hero__shade {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(15, 30, 46, .55) 0%, rgba(15, 30, 46, 0) 60%),
+    linear-gradient(180deg, rgba(15, 30, 46, .5) 0%, rgba(15, 30, 46, 0) 30%, rgba(15, 30, 46, .7) 72%, rgba(15, 30, 46, .92) 100%);
+}
+.im-hero__copy { width: 100%; padding-top: 150px; padding-bottom: clamp(56px, 6.6vw, 96px); align-items: end; row-gap: 28px; }
+.im-hero__title {
+  grid-column: 1 / span 8;
+  font-weight: 700; font-size: clamp(2.75rem, 6vw, 5.5rem);
+  line-height: .96; letter-spacing: -.045em; max-width: 12ch; text-wrap: balance;
+}
+.im-hero__aside { grid-column: 9 / -1; padding-bottom: .5em; }
+.im-hero__lead { font-size: clamp(1.125rem, 1.3vw, 1.25rem); line-height: 1.45; font-weight: 700; letter-spacing: -.01em; max-width: 30ch; margin-bottom: 14px; }
+.im-hero__aside p + p { color: var(--on-ink); max-width: 34ch; }
+
+html.motion .im-hero__title { animation: rise .9s .1s var(--ease-out) both; }
+html.motion .im-hero__aside { animation: rise .9s .3s var(--ease-out) both; }
+
+/* ---------- 2. eligible assets: tabs ---------- */
+.tabs__list { position: relative; display: flex; gap: clamp(24px, 3.4vw, 52px); border-bottom: 1px solid var(--line); }
+.tabs__tab {
+  border: 0; background: none; cursor: pointer; padding: 0 0 16px;
+  font-weight: 700; font-size: clamp(1.25rem, 1.9vw, 1.625rem); line-height: 1.2; letter-spacing: -.025em;
+  color: var(--slate); text-align: left; transition: color .2s ease;
+}
+.tabs__tab[aria-selected="true"] { color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .tabs__tab:hover { color: var(--ink); } }
+.tabs__tab:focus-visible { outline-offset: 4px; }
+/* the Deep Blue rule under the open tab slides to the new one */
+.tabs__ink {
+  position: absolute; left: 0; bottom: -1px; height: 2px; width: var(--w, 0px);
+  background: var(--deep); transform: translateX(var(--x, 0px));
+}
+.tabs.is-ready .tabs__ink { transition: transform .45s var(--ease-out), width .45s var(--ease-out); }
+html:not(.js) .tabs__ink { display: none; }
+html:not(.js) .tabs__panel[hidden] { display: block; margin-top: 56px; }
+
+/* the stage map: five steps on the path. Lit steps are the ones this category covers. */
+.stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; margin-top: clamp(32px, 3.4vw, 44px); }
+.stages li { display: grid; gap: 10px; align-content: start; }
+.stages i { height: 6px; background: var(--line); transition: background-color .35s var(--ease-out) var(--d, 0s); }
+.stages span { font-size: .875rem; font-weight: 700; line-height: 1.3; color: var(--slate); transition: color .25s ease var(--d, 0s); }
+.stages li.is-lit i { background: var(--deep); }
+.stages li.is-lit span { color: var(--ink); }
+/* bench engineering is outside what Technomark funds: hatched, never filled */
+.stages li.is-out i { background: repeating-linear-gradient(135deg, var(--line) 0 1.5px, transparent 1.5px 5px); box-shadow: inset 0 0 0 1px var(--line); }
+.stages li.is-out.is-flag i { background: repeating-linear-gradient(135deg, var(--ink) 0 1.5px, transparent 1.5px 5px); box-shadow: inset 0 0 0 1px var(--ink); }
+.stages li.is-out.is-flag span { color: var(--ink); }
+.stages li.is-dim span { color: var(--slate); }
+html:not(.js) .stages li:not(.is-out) i { background: var(--deep); }
+
+/* the three groups open on a 2px Ink rule and divide on 1px Line rules, like the home figures */
+.groups { margin-top: clamp(32px, 3.4vw, 44px); border-top: 2px solid var(--ink); }
+.group { grid-column: span 4; padding-top: 24px; transition: opacity .25s ease; }
+.group + .group { border-left: 1px solid var(--line); padding-left: var(--col-gap); margin-left: calc(var(--col-gap) * -1); }
+.group:not(:last-child) { padding-right: var(--col-gap); }   /* keeps long lines off the next group's rule */
+.group h4 { margin: 0 0 14px; font-weight: 700; font-size: clamp(1.25rem, 1.7vw, 1.5rem); line-height: 1.2; letter-spacing: -.025em; }
+.group ul { border-bottom: 1px solid var(--line); }
+.group li { padding: 12px 0; border-top: 1px solid var(--line); font-size: .9688rem; line-height: 1.5; color: var(--slate); max-width: 36ch; }
+.groups.has-hover .group:not(.is-hover) { opacity: .42; }
+.tabs__panel:focus-visible { outline-offset: 8px; }
+
+html.motion .tabs__panel.is-in .group { animation: rise .5s var(--ease-out) backwards; }
+html.motion .tabs__panel.is-in .group:nth-child(2) { animation-delay: .05s; }
+html.motion .tabs__panel.is-in .group:nth-child(3) { animation-delay: .1s; }
+
+.assets__note { margin-top: 28px; font-size: .9375rem; color: var(--slate); }
+
+/* ---------- 3. the formula ---------- */
+.calc { border-top: 2px solid var(--ink); padding-top: clamp(28px, 3vw, 40px); row-gap: clamp(48px, 5vw, 72px); }
+.calc__budget { grid-column: 1 / span 4; }
+.calc__split { grid-column: 6 / -1; grid-row: 1 / span 2; }
+.calc__label { display: block; font-size: .875rem; font-weight: 700; color: var(--slate); }
+.calc__total {
+  display: block; margin: 14px 0 28px;
+  font-weight: 700; font-size: clamp(3rem, 5.4vw, 5rem); line-height: 1; letter-spacing: -.05em; font-variant-numeric: tabular-nums;
+}
+.calc__total i, .split__fig i { font-style: normal; color: var(--cell); }
+
+/* budget slider: a 2px track, Deep Blue up to the value, a square Ink thumb */
+.range { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 32px; margin: 0; background: transparent; cursor: pointer; --p: 50%; }
+.range::-webkit-slider-runnable-track { height: 2px; background: linear-gradient(var(--deep), var(--deep)) 0 0 / var(--p) 100% no-repeat, var(--line); }
+.range::-moz-range-track { height: 2px; background: var(--line); }
+.range::-moz-range-progress { height: 2px; background: var(--deep); }
+.range::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; margin-top: -10px; border: 0; background: var(--ink); box-shadow: 0 0 0 4px var(--white); transition: transform .16s var(--ease-out); }
+.range::-moz-range-thumb { width: 22px; height: 22px; border: 0; border-radius: 0; background: var(--ink); box-shadow: 0 0 0 4px var(--white); }
+.range:active::-webkit-slider-thumb { transform: scale(1.12); }
+.range:focus-visible { outline: none; }
+.range:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--deep); outline-offset: 3px; }
+.range:focus-visible::-moz-range-thumb { outline: 2px solid var(--deep); outline-offset: 3px; }
+.range__ends { display: flex; justify-content: space-between; margin-top: 4px; font-size: .875rem; color: var(--slate); font-variant-numeric: tabular-nums; }
+
+/* the split bar: the whole CRO budget, split at Technomark's share. The readouts sit over each side. */
+.split { --s: calc(var(--share) * 1%); margin-top: 14px; }
+.split__reads { display: grid; grid-template-columns: var(--s) minmax(0, 1fr); align-items: start; margin-bottom: 20px; }
+.split__read { display: grid; gap: 10px; min-width: 0; padding-right: 16px; }
+.split__read--co { padding-left: 16px; padding-right: 0; }
+.split__fig {
+  display: block; font-weight: 700; font-size: clamp(2rem, 3.6vw, 3.5rem);
+  line-height: 1; letter-spacing: -.045em; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.split__cap { font-size: .875rem; line-height: 1.4; color: var(--slate); }
+.split__cap b { display: block; font-weight: 700; color: var(--ink); }
+
+.split__bar {
+  position: relative; display: grid; grid-template-columns: var(--s) minmax(0, 1fr);
+  height: clamp(76px, 7vw, 100px); cursor: pointer; touch-action: pan-y; user-select: none; -webkit-user-select: none;
+}
+.split__tm { position: relative; overflow: hidden; background: var(--deep); color: #fff; }
+/* the logo's cells gather toward the split, where the share is decided */
+.split__tm::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(94, 169, 221, .6) 1.1px, transparent 1.6px);
+  background-size: 14px 14px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000);
+  mask-image: linear-gradient(90deg, transparent 25%, #000);
+}
+.split__co { position: relative; overflow: hidden; background: var(--mist); color: var(--ink); }
+.split__pct {
+  position: absolute; left: 18px; bottom: 14px;
+  font-weight: 700; font-size: clamp(1.25rem, 1.9vw, 1.625rem); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums;
+}
+.split__pct i { font-style: normal; }
+.split__co .split__pct { left: 30px; }
+.split__tm .split__pct i { color: var(--cell); }
+.split__co .split__pct i { color: var(--slate); }
+
+/* the handle: an Ink divider with a square grip, 44px wide to the touch */
+.split__handle {
+  position: absolute; top: -12px; bottom: -12px; left: var(--s); width: 44px; margin-left: -22px;
+  display: grid; place-items: center; cursor: ew-resize; touch-action: none; outline: none;
+}
+.split__handle::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; margin-left: -1.5px; background: var(--ink); }
+.split__handle::after {
+  content: ""; position: relative; width: 22px; height: 40px; background: var(--ink);
+  background-image: linear-gradient(#fff, #fff), linear-gradient(#fff, #fff);
+  background-size: 1.5px 14px; background-position: 7.5px 50%, 13px 50%; background-repeat: no-repeat;
+  transition: transform .16s var(--ease-out);
+}
+.split.is-drag .split__handle::after { transform: scaleY(1.12); }
+.split__handle:focus-visible::after { outline: 2px solid var(--deep); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .split__handle:hover::after { transform: scaleY(1.08); } }
+.split.is-drag, .split.is-drag * { cursor: ew-resize; }
+
+/* the band the split can move in: 30% to 60% */
+.split__range { position: relative; height: 44px; margin-top: 16px; }
+.split__range::before { content: ""; position: absolute; left: 30%; width: 30%; top: 0; height: 8px; border: 1px solid var(--ink); border-top: 0; }
+.split__range span { position: absolute; left: 30%; top: 16px; font-size: .875rem; font-weight: 700; color: var(--slate); white-space: nowrap; }
+.calc__caption { margin-top: 8px; font-size: .9375rem; line-height: 1.55; color: var(--slate); max-width: 60ch; }
+
+.calc__terms { grid-column: 1 / span 4; grid-row: 2; align-self: start; }
+.calc__terms h3 { margin-bottom: 12px; font-size: .875rem; font-weight: 700; color: var(--slate); letter-spacing: 0; }
+.calc__terms ul { border-bottom: 1px solid var(--line); }
+.calc__terms li { padding: 12px 0; border-top: 1px solid var(--line); font-size: .9688rem; line-height: 1.5; color: var(--ink); }
+.calc { grid-template-rows: auto 1fr; }
+
+/* ---------- 4. guarantees: the headline pins, the guarantee in view takes the Ink rule ---------- */
+.pins { align-items: start; }
+.pins__head { grid-column: 1 / span 5; position: sticky; top: 112px; }
+.pins__head .lede { margin-top: 18px; color: var(--slate); }
+.pins__list { grid-column: 7 / -1; border-bottom: 1px solid var(--line); }
+.pin-row { position: relative; padding: 26px 0 clamp(64px, 11vh, 112px); border-top: 1px solid var(--line); }
+.pin-row:last-child { padding-bottom: 36px; }
+.pin-row h3 { font-size: clamp(1.625rem, 2.6vw, 2.25rem); line-height: 1.1; letter-spacing: -.03em; transition: color .3s ease; }
+.pin-row p { margin-top: 12px; color: var(--slate); max-width: 44ch; }
+.pin-row__bar { position: absolute; left: 0; right: 0; top: -1px; height: 2px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .55s var(--ease-out); }
+.pins.is-live .pin-row h3 { color: var(--slate); }
+.pins.is-live .pin-row.is-on h3 { color: var(--ink); }
+.pin-row.is-on .pin-row__bar { transform: scaleX(1); }
+html:not(.js) .pin-row__bar { transform: scaleX(1); }
+
+/* ---------- 5. footer CTA: a longer line than the home page's ---------- */
+.foot__title--long { font-size: clamp(2.5rem, 4.8vw, 4.5rem); line-height: .98; letter-spacing: -.045em; max-width: 12ch; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1100px) {
+  .im-hero__title { grid-column: 1 / -1; }
+  .im-hero__aside { grid-column: 1 / span 7; }
+  .calc__budget, .calc__terms { grid-column: 1 / span 5; }
+  .calc__split { grid-column: 7 / -1; }
+}
+
+@media (max-width: 960px) {
+  .nav--ink:not(.is-solid) .nav__logo-light, .nav__logo img { width: 180px; }
+  .im-hero__aside { grid-column: 1 / -1; }
+  .group, .group + .group { grid-column: 1 / -1; border-left: 0; padding-left: 0; padding-right: 0; margin-left: 0; }
+  .group + .group { margin-top: 32px; padding-top: 22px; border-top: 2px solid var(--ink); }
+  .groups { row-gap: 0; }
+  .calc__budget, .calc__split { grid-column: 1 / -1; }
+  .calc__terms, .calc__split { grid-column: 1 / -1; grid-row: auto; }
+  .calc { grid-template-rows: none; }
+  .pins__head { grid-column: 1 / -1; position: static; margin-bottom: 36px; }
+  .pins__list { grid-column: 1 / -1; }
+  .pin-row { padding-bottom: 40px; }
+}
+
+@media (max-width: 640px) {
+  .im-hero { min-height: 540px; }
+  .im-hero__copy { padding-top: 120px; }
+  .stages span { font-size: .75rem; }
+  .split__reads { grid-template-columns: 1fr 1fr; }
+  .split__read--co { padding-left: 12px; }
+  .split__pct { left: 10px; bottom: 10px; }
+  .split__range span { left: 0; }
+  .tabs__list { gap: 20px; }
+  .tabs__tab { font-size: 1.0625rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tabs.is-ready .tabs__ink, .stages i, .stages span, .pin-row__bar, .group, .split__handle::after { transition: none; }
+}

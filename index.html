@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technomark Life Sciences | Bridging the gap between the lab and the patient</title>
+  <meta name="description" content="Technomark is a specialty venture capital firm that co-funds preclinical and clinical development for equity, on a fixed budget, since 1987.">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="motion.css">
+  <script>
+    (function (r) {
+      r.classList.add('js');
+      /* motion is off under reduced motion, and with ?static (plain layout for checks) */
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]static\b/.test(location.search)) r.classList.add('motion');
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="#top" aria-label="Technomark Life Sciences, home">
+        <img src="assets/logo/logo.svg" alt="Technomark Life Sciences" width="196" height="22">
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="investment-model.html">Investment model</a>
+        <a href="track-record.html">Track record</a>
+        <a href="#cases">Case studies</a>
+        <a href="#contact">Contact us</a>
+      </nav>
+      <a class="btn btn--line btn--sm nav__cta" href="#contact">Submit your program</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="sheet" data-menu>
+        <span class="sr-only">Open menu</span><i></i><i></i>
+      </button>
+    </div>
+    <div class="sheet" id="sheet" hidden>
+      <a href="investment-model.html">Investment model</a>
+      <a href="track-record.html">Track record</a>
+      <a href="#cases">Case studies</a>
+      <a href="#contact">Contact us</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO. The v4 bridge in fog, one screen tall. The lab tower on the left, the patient tower on the right. -->
+    <section class="hero" id="top" data-hero>
+      <div class="hero__stage" data-stage>
+        <canvas class="hero__gl" data-gl aria-hidden="true"></canvas>
+        <div class="hero__fallback" aria-hidden="true"><svg class="bridge-art" viewBox="0 0 2880 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <path class="b-water" pathLength="1" d="M0 290H2880 M0 299H2880 M0 308H2880 M950 299h60M962 308h36 M1870 299h60M1882 308h36"/>
+  <path class="b-pier" pathLength="1" d="M254 248V290M266 248V290M250 254H270 M434 248V290M446 248V290M430 254H450 M614 248V290M626 248V290M610 254H630 M794 248V290M806 248V290M790 254H810 M2074 248V290M2086 248V290M2070 254H2090 M2254 248V290M2266 248V290M2250 254H2270 M2434 248V290M2446 248V290M2430 254H2450 M2614 248V290M2626 248V290M2610 254H2630 M2794 248V290M2806 248V290M2790 254H2810 M120 290V224H200V290 M2680 290V224H2760V290"/>
+  <path class="b-deck" pathLength="1" d="M0 230H2880 M0 248H2880 M0 230 L16 248 L32 230 L48 248 L64 230 L80 248 L96 230 L112 248 L128 230 L144 248 L160 230 L176 248 L192 230 L208 248 L224 230 L240 248 L256 230 L272 248 L288 230 L304 248 L320 230 L336 248 L352 230 L368 248 L384 230 L400 248 L416 230 L432 248 L448 230 L464 248 L480 230 L496 248 L512 230 L528 248 L544 230 L560 248 L576 230 L592 248 L608 230 L624 248 L640 230 L656 248 L672 230 L688 248 L704 230 L720 248 L736 230 L752 248 L768 230 L784 248 L800 230 L816 248 L832 230 L848 248 L864 230 L880 248 L896 230 L912 248 L928 230 L944 248 L960 230 L976 248 L992 230 L1008 248 L1024 230 L1040 248 L1056 230 L1072 248 L1088 230 L1104 248 L1120 230 L1136 248 L1152 230 L1168 248 L1184 230 L1200 248 L1216 230 L1232 248 L1248 230 L1264 248 L1280 230 L1296 248 L1312 230 L1328 248 L1344 230 L1360 248 L1376 230 L1392 248 L1408 230 L1424 248 L1440 230 L1456 248 L1472 230 L1488 248 L1504 230 L1520 248 L1536 230 L1552 248 L1568 230 L1584 248 L1600 230 L1616 248 L1632 230 L1648 248 L1664 230 L1680 248 L1696 230 L1712 248 L1728 230 L1744 248 L1760 230 L1776 248 L1792 230 L1808 248 L1824 230 L1840 248 L1856 230 L1872 248 L1888 230 L1904 248 L1920 230 L1936 248 L1952 230 L1968 248 L1984 230 L2000 248 L2016 230 L2032 248 L2048 230 L2064 248 L2080 230 L2096 248 L2112 230 L2128 248 L2144 230 L2160 248 L2176 230 L2192 248 L2208 230 L2224 248 L2240 230 L2256 248 L2272 230 L2288 248 L2304 230 L2320 248 L2336 230 L2352 248 L2368 230 L2384 248 L2400 230 L2416 248 L2432 230 L2448 248 L2464 230 L2480 248 L2496 230 L2512 248 L2528 230 L2544 248 L2560 230 L2576 248 L2592 230 L2608 248 L2624 230 L2640 248 L2656 230 L2672 248 L2688 230 L2704 248 L2720 230 L2736 248 L2752 230 L2768 248 L2784 230 L2800 248 L2816 230 L2832 248 L2848 230 L2864 248 L2880 230"/>
+  <path class="b-tower" pathLength="1" d="M958 290L965 40H974L969 290 M1002 290L995 40H986L991 290 M973.6 58H986.4M973.6 68H986.4 M972.4 120H987.6M972.4 130H987.6 M971 190H989M971 200H989 M962 40H998M980 40V26 M1878 290L1885 40H1894L1889 290 M1922 290L1915 40H1906L1911 290 M1893.6 58H1906.4M1893.6 68H1906.4 M1892.4 120H1907.6M1892.4 130H1907.6 M1891 190H1909M1891 200H1909 M1882 40H1918M1900 40V26"/>
+  <path class="b-cable" pathLength="1" d="M980 46 L995.3 57.1 L1010.7 67.9 L1026 78.3 L1041.3 88.3 L1056.7 97.9 L1072 107.2 L1087.3 116.1 L1102.7 124.6 L1118 132.7 L1133.3 140.4 L1148.7 147.8 L1164 154.8 L1179.3 161.4 L1194.7 167.6 L1210 173.5 L1225.3 179 L1240.7 184.1 L1256 188.8 L1271.3 193.1 L1286.7 197.1 L1302 200.7 L1317.3 203.9 L1332.7 206.7 L1348 209.2 L1363.3 211.3 L1378.7 213 L1394 214.3 L1409.3 215.2 L1424.7 215.8 L1440 216 L1455.3 215.8 L1470.7 215.2 L1486 214.3 L1501.3 213 L1516.7 211.3 L1532 209.2 L1547.3 206.7 L1562.7 203.9 L1578 200.7 L1593.3 197.1 L1608.7 193.1 L1624 188.8 L1639.3 184.1 L1654.7 179 L1670 173.5 L1685.3 167.6 L1700.7 161.4 L1716 154.8 L1731.3 147.8 L1746.7 140.4 L1762 132.7 L1777.3 124.6 L1792.7 116.1 L1808 107.2 L1823.3 97.9 L1838.7 88.3 L1854 78.3 L1869.3 67.9 L1884.7 57.1 L1900 46 M160 226 L173.7 226 L187.3 225.9 L201 225.7 L214.7 225.4 L228.3 225.1 L242 224.6 L255.7 224 L269.3 223.3 L283 222.5 L296.7 221.6 L310.3 220.5 L324 219.4 L337.7 218.2 L351.3 216.9 L365 215.5 L378.7 214 L392.3 212.4 L406 210.6 L419.7 208.8 L433.3 206.9 L447 204.9 L460.7 202.7 L474.3 200.5 L488 198.2 L501.7 195.7 L515.3 193.2 L529 190.5 L542.7 187.8 L556.3 184.9 L570 182 L583.7 178.9 L597.3 175.8 L611 172.5 L624.7 169.2 L638.3 165.7 L652 162.2 L665.7 158.5 L679.3 154.7 L693 150.9 L706.7 146.9 L720.3 142.8 L734 138.6 L747.7 134.4 L761.3 130 L775 125.5 L788.7 120.9 L802.3 116.2 L816 111.4 L829.7 106.5 L843.3 101.6 L857 96.5 L870.7 91.3 L884.3 86 L898 80.6 L911.7 75.1 L925.3 69.4 L939 63.7 L952.7 57.9 L966.3 52 L980 46 M1900 46 L1913.7 52 L1927.3 57.9 L1941 63.7 L1954.7 69.4 L1968.3 75.1 L1982 80.6 L1995.7 86 L2009.3 91.3 L2023 96.5 L2036.7 101.6 L2050.3 106.5 L2064 111.4 L2077.7 116.2 L2091.3 120.9 L2105 125.5 L2118.7 130 L2132.3 134.4 L2146 138.6 L2159.7 142.8 L2173.3 146.9 L2187 150.9 L2200.7 154.7 L2214.3 158.5 L2228 162.2 L2241.7 165.7 L2255.3 169.2 L2269 172.5 L2282.7 175.8 L2296.3 178.9 L2310 182 L2323.7 184.9 L2337.3 187.8 L2351 190.5 L2364.7 193.2 L2378.3 195.7 L2392 198.2 L2405.7 200.5 L2419.3 202.7 L2433 204.9 L2446.7 206.9 L2460.3 208.8 L2474 210.6 L2487.7 212.4 L2501.3 214 L2515 215.5 L2528.7 216.9 L2542.3 218.2 L2556 219.4 L2569.7 220.5 L2583.3 221.6 L2597 222.5 L2610.7 223.3 L2624.3 224 L2638 224.6 L2651.7 225.1 L2665.3 225.4 L2679 225.7 L2692.7 225.9 L2706.3 226 L2720 226"/>
+  <path class="b-hanger" pathLength="1" d="M1003 62.5V230 M1026 78.3V230 M1049 93.1V230 M1072 107.2V230 M1095 120.3V230 M1118 132.7V230 M1141 144.1V230 M1164 154.8V230 M1187 164.5V230 M1210 173.5V230 M1233 181.5V230 M1256 188.8V230 M1279 195.1V230 M1302 200.7V230 M1325 205.3V230 M1348 209.2V230 M1371 212.1V230 M1394 214.3V230 M1417 215.5V230 M1440 216V230 M1463 215.5V230 M1486 214.3V230 M1509 212.1V230 M1532 209.2V230 M1555 205.3V230 M1578 200.7V230 M1601 195.1V230 M1624 188.8V230 M1647 181.5V230 M1670 173.5V230 M1693 164.5V230 M1716 154.8V230 M1739 144.1V230 M1762 132.7V230 M1785 120.3V230 M1808 107.2V230 M1831 93.1V230 M1854 78.3V230 M1877 62.5V230 M266 223.4V230 M289 222.1V230 M312 220.4V230 M335 218.5V230 M358 216.2V230 M381 213.7V230 M404 210.9V230 M427 207.8V230 M450 204.4V230 M473 200.7V230 M496 196.7V230 M519 192.5V230 M542 187.9V230 M565 183.1V230 M588 177.9V230 M611 172.5V230 M634 166.8V230 M657 160.8V230 M680 154.5V230 M703 148V230 M726 141.1V230 M749 133.9V230 M772 126.5V230 M795 118.7V230 M818 110.7V230 M841 102.4V230 M864 93.8V230 M887 84.9V230 M910 75.7V230 M933 66.2V230 M956 56.5V230 M1923 56.1V230 M1946 65.8V230 M1969 75.3V230 M1992 84.5V230 M2015 93.4V230 M2038 102V230 M2061 110.4V230 M2084 118.4V230 M2107 126.2V230 M2130 133.6V230 M2153 140.8V230 M2176 147.7V230 M2199 154.3V230 M2222 160.6V230 M2245 166.6V230 M2268 172.3V230 M2291 177.7V230 M2314 182.9V230 M2337 187.7V230 M2360 192.3V230 M2383 196.6V230 M2406 200.6V230 M2429 204.2V230 M2452 207.6V230 M2475 210.8V230 M2498 213.6V230 M2521 216.1V230 M2544 218.4V230 M2567 220.3V230 M2590 222V230 M2613 223.4V230"/>
+  <circle class="b-beacon b-beacon--lab" cx="980" cy="23" r="4"/><circle class="b-beacon" cx="1900" cy="23" r="4"/>
+</svg></div>
+
+
+        <div class="wrap grid hero__copy">
+          <h1 class="hero__title">Bridging the gap between the lab and the patient.</h1>
+          <div class="hero__aside">
+            <p>We provide the strategic capital and operational expertise to transition complex scientific discoveries into commercial reality.</p>
+            <a class="btn btn--red" href="#contact">Submit your program</a>
+          </div>
+        </div>
+
+        <ul class="wrap grid hero__pillars">
+          <li><strong>Global access</strong><span>Clinical studies in the US, EU and Australia</span></li>
+          <li><strong>Established presence</strong><span>London and Philadelphia, since 1987</span></li>
+          <li><strong>Hands-on approach</strong><span>An extension of your development team</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. MODEL, FIGURES AND WHY PARTNER: one band -->
+    <section class="band band--lab" id="model">
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 h2--lead head__title" data-split>Co-developing and co-funding life science innovations.</h2>
+          <div class="head__side">
+            <p class="lede">A specialty venture capital firm sharing development risk across therapeutics and medical devices.</p>
+            <p>Technomark shares 30% to 60% of preclinical and clinical development costs in exchange for equity. We operate under a fixed budget, absorbing cost overruns to de-risk late-stage asset progression.</p>
+            <a class="link" href="investment-model.html">Explore our co-funding model</a>
+          </div>
+        </div>
+
+        <dl class="grid figures">
+          <div class="fig">
+            <dt>Years operating history</dt>
+            <dd class="fig__num" data-count="38" data-suffix="+">38<i>+</i></dd>
+          </div>
+          <div class="fig">
+            <dt>Clinical program success rate</dt>
+            <dd class="fig__num" data-count="68" data-suffix="%">68<i>%</i></dd>
+          </div>
+          <div class="fig">
+            <dt>Investment size range</dt>
+            <dd class="fig__num fig__num--range">$500K<i>to</i>$46M</dd>
+          </div>
+          <div class="fig">
+            <dt>CRO M&amp;A transactions</dt>
+            <dd class="fig__num" data-count="99">99</dd>
+          </div>
+        </dl>
+
+        <!-- 3. WHY PARTNER. The four reasons as an accordion; the photo frame beside it follows the open one.
+             It steps through on its own until someone picks a reason. -->
+        <div class="grid why" id="why" data-why>
+          <div class="why__head">
+            <h2 class="h2" data-split>Why partner with Technomark?</h2>
+            <p class="lede">A proven track record of de-risking clinical assets and maximizing valuation prior to commercialization or pharma acquisition.</p>
+          </div>
+          <ul class="why__list">
+            <li class="why__item is-on" data-fig="30-60%" data-cap="of development costs, co-funded by us">
+              <h3><button class="why__btn" type="button" id="why-b0" aria-expanded="true" aria-controls="why-p0">Risk-sharing co-funding<i class="why__icon" aria-hidden="true"></i></button></h3>
+              <div class="why__body" id="why-p0" role="region" aria-labelledby="why-b0"><div><p>We contribute 30% to 60% directly to preclinical and GLP tox, CMC and formulation, and clinical trial costs.</p></div></div>
+              <span class="why__bar" aria-hidden="true"></span>
+            </li>
+            <li class="why__item" data-fig="0" data-cap="change orders. Overruns are ours.">
+              <h3><button class="why__btn" type="button" id="why-b1" aria-expanded="false" aria-controls="why-p1">Fixed budget guarantee<i class="why__icon" aria-hidden="true"></i></button></h3>
+              <div class="why__body" id="why-p1" role="region" aria-labelledby="why-b1"><div><p>Technomark absorbs all cost overruns without change orders, protecting biotech runway.</p></div></div>
+              <span class="why__bar" aria-hidden="true"></span>
+            </li>
+            <li class="why__item" data-fig="1 team" data-cap="yours and ours, working as one">
+              <h3><button class="why__btn" type="button" id="why-b2" aria-expanded="false" aria-controls="why-p2">Flexible extension team<i class="why__icon" aria-hidden="true"></i></button></h3>
+              <div class="why__body" id="why-p2" role="region" aria-labelledby="why-b2"><div><p>We act as an integrated extension of your development team, with hands-on or hands-off support as needed.</p></div></div>
+              <span class="why__bar" aria-hidden="true"></span>
+            </li>
+            <li class="why__item" data-fig="3 regions" data-cap="US, EU and Australia">
+              <h3><button class="why__btn" type="button" id="why-b3" aria-expanded="false" aria-controls="why-p3">Global trial footprint<i class="why__icon" aria-hidden="true"></i></button></h3>
+              <div class="why__body" id="why-p3" role="region" aria-labelledby="why-b3"><div><p>Established infrastructure for conducting clinical studies across the US, the EU and Australia.</p></div></div>
+              <span class="why__bar" aria-hidden="true"></span>
+            </li>
+          </ul>
+          <figure class="why__frame" aria-hidden="true">
+            <img class="is-on" src="assets/img/photo-f179682613-960.jpg" alt="" width="960" height="1280">
+            <img src="assets/img/photo-f179834465-960.jpg" alt="" width="960" height="640" loading="lazy">
+            <img src="assets/img/photo-f156545275-960.jpg" alt="" width="960" height="960" loading="lazy">
+            <img src="assets/img/photo-f24053277-960.jpg" alt="" width="960" height="640" loading="lazy">
+            <span class="why__dots"></span>
+            <figcaption class="why__tag"><b class="why__fig">30-60%</b><span class="why__cap">of development costs, co-funded by us</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIME CAPSULE. One horizontal line, five milestones, read left to right. -->
+    <section class="band band--ink capsule" id="history">
+      <canvas class="capsule__field" data-field aria-hidden="true"></canvas>
+      <img class="capsule__fallback" src="assets/img/cell-field.svg" alt="" aria-hidden="true" loading="lazy">
+      <div class="capsule__shade" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="grid head">
+          <h2 class="h2 head__title" data-split>Technomark time capsule.</h2>
+          <p class="lede head__side">Key milestones from 38+ years of pioneering life science partnering and venture investments.</p>
+        </div>
+
+        <ol class="grid line">
+          <li class="moment">
+            <p class="moment__year">1987</p>
+            <h3>Pioneered pharma outsourcing in London</h3>
+            <p>First to provide global drug development outsourcing to Wellcome, Beecham, Hoechst and other major pharmaceutical companies.</p>
+          </li>
+          <li class="moment">
+            <p class="moment__year">1987 to 1999</p>
+            <h3>99 CRO M&amp;A transactions</h3>
+            <p>Completed 99 mergers and acquisitions within the contract research organization sector over 12 years.</p>
+          </li>
+          <li class="moment">
+            <p class="moment__year">1991</p>
+            <h3>First life science venture capital fund</h3>
+            <p>Invested in 7 UK Cambridge University spinouts. 6 were acquired by large pharma, including Biovex, acquired by Amgen for $1B.</p>
+          </li>
+          <li class="moment">
+            <p class="moment__year">2005</p>
+            <h3>Merger of Astellas Pharma</h3>
+            <p>Technomark's corporate finance division established the merger of Yamanouchi Pharmaceutical and Fujisawa Pharmaceutical.</p>
+          </li>
+          <li class="moment moment--now">
+            <p class="moment__year">2008 to today</p>
+            <h3>Evergreen co-development model</h3>
+            <p>Co-funded assets like Thiakis Ltd, acquired by Wyeth/Pfizer, and Glysure Ltd, with CE marks and 500+ patients dosed.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. CASE STUDIES. Each program shows how far it has crossed. -->
+    <section class="band band--lab" id="cases">
+      <div class="wrap">
+        <div class="grid head head--link">
+          <h2 class="h2 head__title" data-split>Case studies.</h2>
+          <a class="link head__side" href="#contact">Dive deeper into our case studies</a>
+        </div>
+
+        <div class="grid cases">
+          <article class="case">
+            <figure class="photo"><img src="assets/img/photo-f142474010-960.jpg" alt="A glucose sensor needle" width="960" height="640" loading="lazy"></figure>
+            <p class="case__meta">Medical device, UK</p>
+            <h3>Glysure Ltd</h3>
+            <p>Continuous intravascular glucose monitoring. CE marks and 500+ patients dosed.</p>
+            <div class="phase" data-at="5" role="img" aria-label="Stage: reached patients, with CE marks"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">CE marked, in patients</p>
+          </article>
+          <article class="case">
+            <figure class="photo"><img src="assets/img/photo-f7803631-960.jpg" alt="A histologic slide under a microscope" width="960" height="1445" loading="lazy"></figure>
+            <p class="case__meta">Oncology biotech, US East Coast</p>
+            <h3>$40M+ NSCLC trial</h3>
+            <p>Phase IIb/III non-small cell lung cancer trial under FDA IND.</p>
+            <div class="phase" data-at="4" role="img" aria-label="Stage: Phase IIb to III"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">Phase IIb to III</p>
+          </article>
+          <article class="case">
+            <figure class="photo"><img src="assets/img/photo-f162111115-960.jpg" alt="An antibiotic sensitivity testing plate reader" width="960" height="540" loading="lazy"></figure>
+            <p class="case__meta">Inflammatory biotech, UK</p>
+            <h3>GLP toxicology program</h3>
+            <p>Preclinical GLP toxicology, IND-enabling program.</p>
+            <div class="phase" data-at="1" role="img" aria-label="Stage: preclinical"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="phase__label">Preclinical</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CONTACT + FOOTER. One navy band: the dot field from v3, the bridge outline at the base. -->
+  <footer class="foot" id="contact">
+    <div class="foot__dots" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="grid foot__cta">
+        <h2 class="foot__title">Submit your program.</h2>
+        <div class="foot__ask">
+          <p>Please send all inquiries for our London and Philadelphia offices to our global coordinator, Ms. Cate Cebass.</p>
+          <a class="btn btn--red" href="mailto:Ccebass@technomarkls.com?subject=Program%20submission">Submit your program</a>
+          <a class="foot__mail" href="mailto:Ccebass@technomarkls.com">Ccebass@technomarkls.com</a>
+        </div>
+      </div>
+
+      <div class="grid foot__cols">
+        <div class="foot__brand">
+          <img src="assets/logo/logo-reversed.svg" alt="Technomark Life Sciences" width="220" height="25">
+          <p>Specialty life science venture capital. Global access and established presence, 38+ years of excellence.</p>
+        </div>
+        <div>
+          <h3>Investment scope</h3>
+          <ul>
+            <li>Late-stage preclinical and GLP tox</li>
+            <li>CMC and formulation</li>
+            <li>Clinical studies, Phase I to III</li>
+            <li>Medical devices, clinical validation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Global footprint</h3>
+          <ul>
+            <li>United States, clinical and preclinical</li>
+            <li>European Union, regulatory and trials</li>
+            <li>Australia, expansion</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site</h3>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="investment-model.html">Investment model</a></li>
+            <li><a href="track-record.html">Track record</a></li>
+            <li><a href="#cases">Case studies</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot__art" data-art><svg class="bridge-art" viewBox="0 0 2880 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <path class="b-water" pathLength="1" d="M0 290H2880 M0 299H2880 M0 308H2880 M950 299h60M962 308h36 M1870 299h60M1882 308h36"/>
+  <path class="b-pier" pathLength="1" d="M254 248V290M266 248V290M250 254H270 M434 248V290M446 248V290M430 254H450 M614 248V290M626 248V290M610 254H630 M794 248V290M806 248V290M790 254H810 M2074 248V290M2086 248V290M2070 254H2090 M2254 248V290M2266 248V290M2250 254H2270 M2434 248V290M2446 248V290M2430 254H2450 M2614 248V290M2626 248V290M2610 254H2630 M2794 248V290M2806 248V290M2790 254H2810 M120 290V224H200V290 M2680 290V224H2760V290"/>
+  <path class="b-deck" pathLength="1" d="M0 230H2880 M0 248H2880 M0 230 L16 248 L32 230 L48 248 L64 230 L80 248 L96 230 L112 248 L128 230 L144 248 L160 230 L176 248 L192 230 L208 248 L224 230 L240 248 L256 230 L272 248 L288 230 L304 248 L320 230 L336 248 L352 230 L368 248 L384 230 L400 248 L416 230 L432 248 L448 230 L464 248 L480 230 L496 248 L512 230 L528 248 L544 230 L560 248 L576 230 L592 248 L608 230 L624 248 L640 230 L656 248 L672 230 L688 248 L704 230 L720 248 L736 230 L752 248 L768 230 L784 248 L800 230 L816 248 L832 230 L848 248 L864 230 L880 248 L896 230 L912 248 L928 230 L944 248 L960 230 L976 248 L992 230 L1008 248 L1024 230 L1040 248 L1056 230 L1072 248 L1088 230 L1104 248 L1120 230 L1136 248 L1152 230 L1168 248 L1184 230 L1200 248 L1216 230 L1232 248 L1248 230 L1264 248 L1280 230 L1296 248 L1312 230 L1328 248 L1344 230 L1360 248 L1376 230 L1392 248 L1408 230 L1424 248 L1440 230 L1456 248 L1472 230 L1488 248 L1504 230 L1520 248 L1536 230 L1552 248 L1568 230 L1584 248 L1600 230 L1616 248 L1632 230 L1648 248 L1664 230 L1680 248 L1696 230 L1712 248 L1728 230 L1744 248 L1760 230 L1776 248 L1792 230 L1808 248 L1824 230 L1840 248 L1856 230 L1872 248 L1888 230 L1904 248 L1920 230 L1936 248 L1952 230 L1968 248 L1984 230 L2000 248 L2016 230 L2032 248 L2048 230 L2064 248 L2080 230 L2096 248 L2112 230 L2128 248 L2144 230 L2160 248 L2176 230 L2192 248 L2208 230 L2224 248 L2240 230 L2256 248 L2272 230 L2288 248 L2304 230 L2320 248 L2336 230 L2352 248 L2368 230 L2384 248 L2400 230 L2416 248 L2432 230 L2448 248 L2464 230 L2480 248 L2496 230 L2512 248 L2528 230 L2544 248 L2560 230 L2576 248 L2592 230 L2608 248 L2624 230 L2640 248 L2656 230 L2672 248 L2688 230 L2704 248 L2720 230 L2736 248 L2752 230 L2768 248 L2784 230 L2800 248 L2816 230 L2832 248 L2848 230 L2864 248 L2880 230"/>
+  <path class="b-tower" pathLength="1" d="M958 290L965 40H974L969 290 M1002 290L995 40H986L991 290 M973.6 58H986.4M973.6 68H986.4 M972.4 120H987.6M972.4 130H987.6 M971 190H989M971 200H989 M962 40H998M980 40V26 M1878 290L1885 40H1894L1889 290 M1922 290L1915 40H1906L1911 290 M1893.6 58H1906.4M1893.6 68H1906.4 M1892.4 120H1907.6M1892.4 130H1907.6 M1891 190H1909M1891 200H1909 M1882 40H1918M1900 40V26"/>
+  <path class="b-cable" pathLength="1" d="M980 46 L995.3 57.1 L1010.7 67.9 L1026 78.3 L1041.3 88.3 L1056.7 97.9 L1072 107.2 L1087.3 116.1 L1102.7 124.6 L1118 132.7 L1133.3 140.4 L1148.7 147.8 L1164 154.8 L1179.3 161.4 L1194.7 167.6 L1210 173.5 L1225.3 179 L1240.7 184.1 L1256 188.8 L1271.3 193.1 L1286.7 197.1 L1302 200.7 L1317.3 203.9 L1332.7 206.7 L1348 209.2 L1363.3 211.3 L1378.7 213 L1394 214.3 L1409.3 215.2 L1424.7 215.8 L1440 216 L1455.3 215.8 L1470.7 215.2 L1486 214.3 L1501.3 213 L1516.7 211.3 L1532 209.2 L1547.3 206.7 L1562.7 203.9 L1578 200.7 L1593.3 197.1 L1608.7 193.1 L1624 188.8 L1639.3 184.1 L1654.7 179 L1670 173.5 L1685.3 167.6 L1700.7 161.4 L1716 154.8 L1731.3 147.8 L1746.7 140.4 L1762 132.7 L1777.3 124.6 L1792.7 116.1 L1808 107.2 L1823.3 97.9 L1838.7 88.3 L1854 78.3 L1869.3 67.9 L1884.7 57.1 L1900 46 M160 226 L173.7 226 L187.3 225.9 L201 225.7 L214.7 225.4 L228.3 225.1 L242 224.6 L255.7 224 L269.3 223.3 L283 222.5 L296.7 221.6 L310.3 220.5 L324 219.4 L337.7 218.2 L351.3 216.9 L365 215.5 L378.7 214 L392.3 212.4 L406 210.6 L419.7 208.8 L433.3 206.9 L447 204.9 L460.7 202.7 L474.3 200.5 L488 198.2 L501.7 195.7 L515.3 193.2 L529 190.5 L542.7 187.8 L556.3 184.9 L570 182 L583.7 178.9 L597.3 175.8 L611 172.5 L624.7 169.2 L638.3 165.7 L652 162.2 L665.7 158.5 L679.3 154.7 L693 150.9 L706.7 146.9 L720.3 142.8 L734 138.6 L747.7 134.4 L761.3 130 L775 125.5 L788.7 120.9 L802.3 116.2 L816 111.4 L829.7 106.5 L843.3 101.6 L857 96.5 L870.7 91.3 L884.3 86 L898 80.6 L911.7 75.1 L925.3 69.4 L939 63.7 L952.7 57.9 L966.3 52 L980 46 M1900 46 L1913.7 52 L1927.3 57.9 L1941 63.7 L1954.7 69.4 L1968.3 75.1 L1982 80.6 L1995.7 86 L2009.3 91.3 L2023 96.5 L2036.7 101.6 L2050.3 106.5 L2064 111.4 L2077.7 116.2 L2091.3 120.9 L2105 125.5 L2118.7 130 L2132.3 134.4 L2146 138.6 L2159.7 142.8 L2173.3 146.9 L2187 150.9 L2200.7 154.7 L2214.3 158.5 L2228 162.2 L2241.7 165.7 L2255.3 169.2 L2269 172.5 L2282.7 175.8 L2296.3 178.9 L2310 182 L2323.7 184.9 L2337.3 187.8 L2351 190.5 L2364.7 193.2 L2378.3 195.7 L2392 198.2 L2405.7 200.5 L2419.3 202.7 L2433 204.9 L2446.7 206.9 L2460.3 208.8 L2474 210.6 L2487.7 212.4 L2501.3 214 L2515 215.5 L2528.7 216.9 L2542.3 218.2 L2556 219.4 L2569.7 220.5 L2583.3 221.6 L2597 222.5 L2610.7 223.3 L2624.3 224 L2638 224.6 L2651.7 225.1 L2665.3 225.4 L2679 225.7 L2692.7 225.9 L2706.3 226 L2720 226"/>
+  <path class="b-hanger" pathLength="1" d="M1003 62.5V230 M1026 78.3V230 M1049 93.1V230 M1072 107.2V230 M1095 120.3V230 M1118 132.7V230 M1141 144.1V230 M1164 154.8V230 M1187 164.5V230 M1210 173.5V230 M1233 181.5V230 M1256 188.8V230 M1279 195.1V230 M1302 200.7V230 M1325 205.3V230 M1348 209.2V230 M1371 212.1V230 M1394 214.3V230 M1417 215.5V230 M1440 216V230 M1463 215.5V230 M1486 214.3V230 M1509 212.1V230 M1532 209.2V230 M1555 205.3V230 M1578 200.7V230 M1601 195.1V230 M1624 188.8V230 M1647 181.5V230 M1670 173.5V230 M1693 164.5V230 M1716 154.8V230 M1739 144.1V230 M1762 132.7V230 M1785 120.3V230 M1808 107.2V230 M1831 93.1V230 M1854 78.3V230 M1877 62.5V230 M266 223.4V230 M289 222.1V230 M312 220.4V230 M335 218.5V230 M358 216.2V230 M381 213.7V230 M404 210.9V230 M427 207.8V230 M450 204.4V230 M473 200.7V230 M496 196.7V230 M519 192.5V230 M542 187.9V230 M565 183.1V230 M588 177.9V230 M611 172.5V230 M634 166.8V230 M657 160.8V230 M680 154.5V230 M703 148V230 M726 141.1V230 M749 133.9V230 M772 126.5V230 M795 118.7V230 M818 110.7V230 M841 102.4V230 M864 93.8V230 M887 84.9V230 M910 75.7V230 M933 66.2V230 M956 56.5V230 M1923 56.1V230 M1946 65.8V230 M1969 75.3V230 M1992 84.5V230 M2015 93.4V230 M2038 102V230 M2061 110.4V230 M2084 118.4V230 M2107 126.2V230 M2130 133.6V230 M2153 140.8V230 M2176 147.7V230 M2199 154.3V230 M2222 160.6V230 M2245 166.6V230 M2268 172.3V230 M2291 177.7V230 M2314 182.9V230 M2337 187.7V230 M2360 192.3V230 M2383 196.6V230 M2406 200.6V230 M2429 204.2V230 M2452 207.6V230 M2475 210.8V230 M2498 213.6V230 M2521 216.1V230 M2544 218.4V230 M2567 220.3V230 M2590 222V230 M2613 223.4V230"/>
+  <circle class="b-beacon b-beacon--lab" cx="980" cy="23" r="4"/><circle class="b-beacon" cx="1900" cy="23" r="4"/>
+</svg></div>
+
+    <div class="wrap foot__base">
+      <p>© 2026 Technomark Life Sciences. All rights reserved.</p>
+      <a href="credits.html">Photographs via Wikimedia Commons</a>
+    </div>
+  </footer>
+
+  <script src="bridge.js" defer></script>
+  <script src="field.js" defer></script>
+  <script src="main.js" defer></script>
+  <script src="motion.js" defer></script>
+</body>
+</html>
