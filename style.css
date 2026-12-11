@@ -102,10 +102,13 @@ h3 { font-weight: 700; font-size: 1.1875rem; line-height: 1.25; letter-spacing: 
 /* ---------- 1. hero ---------- */
 .hero { position: relative; height: 100svh; min-height: 660px; max-height: 1080px; }
 .hero__stage { position: absolute; inset: 0; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(#F2F5F8, #E0E8EF 55%, #CCD8E3); }
-.hero__gl { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+.hero__gl { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; transition: opacity .8s var(--ease-out); }
 .hero__fallback { position: absolute; left: 0; right: 0; bottom: 20%; z-index: -2; color: var(--ink); opacity: .6; }
 .hero__fallback .bridge-art { width: 100%; height: auto; }
 .has-gl .hero__fallback { display: none; }
+/* while the 3D bridge loads, neither the drawing nor the empty canvas shows; the fog-coloured hero holds the space */
+.hero__fallback { transition: opacity .6s var(--ease-out); }
+.gl-wait .hero__fallback, .gl-wait .hero__gl { opacity: 0; }
 
 .hero__copy { padding-top: clamp(112px, 15vh, 150px); align-items: end; row-gap: 28px; }
 .hero__title {

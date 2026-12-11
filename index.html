@@ -14,6 +14,9 @@
       r.classList.add('js');
       /* motion is off under reduced motion, and with ?static (plain layout for checks) */
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]static\b/.test(location.search)) r.classList.add('motion');
+      /* the 3D bridge will load: keep the drawn fallback hidden until it does, and show it only if 3D fails or takes over 5s */
+      try { var c = document.createElement('canvas'); if (c.getContext('webgl2') || c.getContext('webgl')) r.classList.add('gl-wait'); } catch (e) {}
+      setTimeout(function () { if (!r.classList.contains('has-gl')) r.classList.remove('gl-wait'); }, 5000);
     })(document.documentElement);
   </script>
 </head>

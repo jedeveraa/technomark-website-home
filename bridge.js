@@ -13,7 +13,7 @@
   try {
     THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js');
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  } catch (e) { return; }
+  } catch (e) { document.documentElement.classList.remove('gl-wait'); return; }
   document.documentElement.classList.add('has-gl');
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -249,6 +249,6 @@
       })(s);
     }
   };
-  requestAnimationFrame(frame);
+  requestAnimationFrame(n => { frame(n); requestAnimationFrame(() => document.documentElement.classList.remove('gl-wait')); });   // fade the scene in once its first frame is drawn
   window.TMBridge.lift();
 })();
