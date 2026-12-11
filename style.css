@@ -202,7 +202,7 @@ h3 { font-weight: 700; font-size: 1.1875rem; line-height: 1.25; letter-spacing: 
 /* only the incoming photo moves. The one it covers holds still, and older ones drop out instantly
    (no transition on the way out), so fast clicks never show a third photo sliding over the second. */
 .why__frame img.was-on { clip-path: inset(0); transform: scale(1); z-index: 0; }
-.why__frame img.is-on { clip-path: inset(0); transform: scale(1); z-index: 1; transition: clip-path .75s var(--ease-out), transform 1.2s var(--ease-out); }
+.why__frame img.is-on { clip-path: inset(0); transform: scale(1); z-index: 2; transition: clip-path .75s var(--ease-out), transform 1.2s var(--ease-out); }
 .why__dots {
   position: absolute; inset: 0; z-index: 2; pointer-events: none;
   background-image: radial-gradient(rgba(94, 169, 221, .7) 1.1px, transparent 1.6px);
